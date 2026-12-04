@@ -1,0 +1,2001 @@
+listing_id,market_area,property_type,asking_price_cad,living_area_m2,bedrooms,bathrooms,year_built,condition,transit_distance_km,garage,listing_month,sold_within_30_days
+L00062,Outer suburb,Detached,776000,147,4,1,2020,Renovated,3.2,Yes,11,0
+L00946,Outer suburb,Detached,744000,179,4,3,1967,Good,2.5,Yes,5,0
+L01687,Central,Condo,806000,120,3,3,2019,Good,1.2,No,7,0
+L00604,Central,Townhouse,802000,167,4,2,1959,Good,0.3,No,8,1
+L00626,South shore,Condo,"CAD 508,000",106,3,1,2014,Good,2.0,Yes,7,0
+L00340,Inner suburb,Townhouse,617000,101,3,2,1963,Renovated,1.7,Yes,12,1
+L01681,West island,Condo,370000,62,2,2,1975,Good,3.8,Yes,1,0
+L00170,West island,Condo,723000,156,3,2,1985,Needs work,3.3,Yes,8,0
+L00468,Outer suburb,Townhouse,513000,120,3,2,1969,Good,3.0,No,10,1
+L01337,Inner suburb,Condo,397000,62,2,1,1974,Renovated,1.9,No,4,1
+L00072,Central,Condo,744000,118,4,1,1995,Good,0.1,No,1,0
+L01157,Central,Condo,312000,45 m²,1,1,2022,Good,0.1,No,7,1
+L01121,Inner suburb,Townhouse,602000,118,3,3,2004,Good,0.9,Yes,4,1
+L00121,Inner suburb,Townhouse,791000,128,2,2,2009,Good,1.5,No,1,1
+L00992,Inner suburb,Townhouse,540000,123,3,2,1975,Renovated,2.4,no,3,1
+L00683,Outer suburb,Condo,299000,84,3,1,1984,Good,4.0,No,11,0
+L00694,Central,Townhouse,630000,130,4,3,2006,Good,0.1,Yes,11,0
+L00177,Outer suburb,Townhouse,406000,110,3,1,1966,Needs work,3.1,No,4,0
+L01680,West island,Detached,884000,145,3,3,1996,Renovated,3.2,Yes,4,0
+L00568,Inner suburb,Townhouse,550000,123,3,2,2010,good,1.8,Yes,7,1
+L01814,Inner suburb,Townhouse,530000,107,2,2,2019,Good,1.5,Yes,5,0
+L01098,South shore,Townhouse,472000,105,3,2,1985,Needs work,2.5,Yes,3,0
+L01594,West island,Condo,411000,71,1,2,1997,Good,2.8,No,8,1
+L01080,Outer suburb,Condo,379000,77,3,1,1989,Renovated,2.1,No,9,0
+L01056,West island,Detached,1231000,228,6,4,1945,Renovated,unknown,Yes,11,0
+L01601,Central,Condo,560000,112,4,1,1977,Needs work,1.1,No,12,1
+L00159,Central,Townhouse,609000,121,3,2,1989,NEEDS WORK,0.6,Yes,5,1
+L00494,West island,Detached,855000,174,5,3,1957,Good,2.2,No,10,0
+L01728,Outer suburb,Detached,0,164,4,3,1994,Renovated,1.3,Yes,7,0
+L00144,Inner suburb,Condo,411000,109,3,2,1978,Needs work,0.1,Yes,10,1
+L01427,Inner suburb,Detached,681000,234,6,3,1947,Needs work,0.8,Yes,11,0
+L01562,Inner suburb,Detached,431000,73,2,2,1972,Good,2.4,Yes,3,0
+L00198,West island,Condo,436000,111,3,2,1972,Good,2.6,Yes,8,1
+L00379,Central,  Townhouse  ,572000,125,3,2,2020,Needs work,0.1,No,4,0
+L00353,Central,Detached,1026000,126,3,2,2013,Good,0.8,Yes,1,1
+L01866,South shore,Condo,334000,52,1,1,2005,Good,1.2,Yes,8,0
+L00270,West island,Detached,804000,166,4,3,1991,Good,2.5,Yes,10,1
+L01939,South shore,Detached,584000,113,2,1,1997,Good,1.9,No,11,0
+L00991,Outer suburb,Townhouse,351000,97,1,2,1967,Renovated,3.9,unknown,8,1
+L00275,Inner suburb,Townhouse,730000,190,4,3,2024,Needs work,1.6,Yes,4,0
+L01553,Inner suburb,Detached,453000,98,3,1,1952,unknown,1.1,Yes,12,1
+L00549,Outer suburb,Detached,717000,172,3,3,2012,Good,1.9,Yes,3,0
+L01405,West island,Townhouse,507000,124,4,2,1997,Good,2.4,Yes,11,0
+L01550,South shore,Townhouse,587000,147,4,3,2015,Good,1.8,Yes,6,1
+L01144,Central,Condo,738000,133,2,2,1981,Good,1.1,No,7,0
+L00266,Inner suburb,Detached,796000,159,4,2,2011,Good,0.8,Yes,5,1
+L00700,Central,Condo,440000,72,2,2,2004,Good,1.0,No,8,0
+L01419,Central,Townhouse,610000,126,3,2,1978,Needs work,0.1,Yes,12,0
+L00806,Inner suburb,Condo,414000,73,2,1,1990,Good,1.8,Yes,3,0
+L01093,Central,Condo,498000,87,2,1,1976,Needs work,0.1,Yes,9,0
+L00596,Inner suburb,Townhouse,498000,144,3,3,1953,Good,1.8,No,5,1
+L01717,West island,Detached,1006000,227,5,3,1970,Good,2.2,Yes,4,1
+L01522,Inner suburb,Detached,753000,170,4,2,1966,GOOD,1.0,Yes,4,1
+L00512,Inner suburb,Detached,686000,176,4,3,1977,Good,0.4,Yes,8,1
+L00861,Outer suburb,Townhouse,492000,139,3,2,1990,Needs work,2.1,Yes,6,0
+L01561,Inner suburb,Detached,891000,165,4,2,1987,Renovated,1.8,No,6,0
+L01495,Central,Condo,326000,41,2,1,1971,Needs work,0.9,Yes,3,0
+L00604,Central,Townhouse,802000,167,4,2,1959,Good,0.3,No,8,1
+L01178,Central,Condo,528000,86,1,1,1983,Renovated,1.7,No,6,1
+L01812,Inner suburb,Detached,564000,155,4,2,2099,Needs work,0.6,Yes,5,1
+L01289,Central,Condo,503000,85,2,1,2008,Good,1.0,No,10,1
+L01548,Inner suburb,Condo,513000,115,3,2,1976,Good,1.2,No,1,0
+L00481,Inner suburb,Condo,446000,95,3,2,2024,Good,2.0 km,Yes,1,1
+L00917,Inner suburb,Townhouse,603000,124,3,2,1973,Needs work,2.1,Yes,7,1
+L01134,Outer suburb,Detached,671000,180,4,3,2012,Renovated,2.6,Yes,8,0
+L00058,Inner suburb,Condo,535000,70,2,1,1976,Renovated,1.5,No,3,0
+L00600,Inner suburb,Townhouse,438000,87,2,1,1966,Good,0.7,Yes,8,1
+L01754,Outer suburb,Detached,774000,198,5,2,1996,Good,1.2,Yes,10,0
+L01384,West island,Detached,780000,181,4,2,1959,Good,2.9,No,10,1
+L00764,Outer suburb,Detached,498000,131,4,2,1947,Needs work,2.8,Yes,4,0
+L00932,Outer suburb,Detached,643000,180,4,3,1992,Good,3.6,  Yes  ,11,1
+L01018,Outer suburb,Detached,711000,189,5,2,1962,Renovated,2.8,No,9,0
+L00299,Central,Condo,587000,115,3,3,1987,Needs work,1.5,No,8,0
+L01033,Inner suburb,Condo,"CAD 338,000",71,2,1,2025,Needs work,0.9,No,1,0
+L01232,South shore,Condo,457000,83,1,1,1971,Renovated,2.0,No,8,0
+L01590,Outer suburb,Detached,551000,135,3,1,2015,Good,2.6,No,3,0
+L00891,Outer suburb,Townhouse,414000,97,2,3,1990,Good,2.9,No,2,1
+L00083,Inner suburb,Townhouse,608000,140,2,2,2008,Good,2.5,Yes,3,0
+L01530,West island,Detached,1114000,179,4,3,1999,Good,1.9,Yes,7,0
+L01661,Inner suburb,Condo,"CAD 457,000",97,2,2,1976,Good,0.3,No,10,1
+L01656,Outer suburb,Townhouse,454000,121,4,2,1992,,2.6,Yes,8,0
+L01473,West island,Condo,490000,91,1,1,,Renovated,2.8,No,3,0
+L01653,Inner suburb,Detached,606000,173,4,3,1967,Needs work,1.5,Yes,4,1
+L00413,Central,Detached,1014000,156,3,2,2002,Renovated,0.4,Yes,10,1
+L00702,South shore,Detached,774000,186,4,3,1994,Renovated,2.7,Yes,10,1
+L01193,Inner suburb,Townhouse,554000,100,2,2,2014,Good,0.1,Yes,10,0
+L01127,West island,Detached,1059000,253,5,4,1994,Renovated,2.8,Yes,5,0
+L00628,South shore,Townhouse,560000,138,4,2,1966,Needs work,2.8,Yes,2,0
+L01155,Central,Condo,562000,94,2,2,1990,Renovated,0.1,No,1,0
+L01261,Inner suburb,Detached,1003000,267,6,4,1945,Needs work,1.6,Yes,11,0
+L01118,Inner suburb,Condo,446000,84,2,2,1991,Renovated,0.4,No,9,1
+L00713,South shore,Townhouse,617000,165,3,2,1967,Good,1.6,Yes,11,0
+L00765,West island,Detached,784000,193,4,3,2015,Renovated,2.3,Yes,7,1
+L00080,Outer suburb,Detached,803000,200,5,2,1961,Renovated,3.4,Yes,2,0
+L01722,Inner suburb,Detached,842000,187,4,3,1967,Needs work,0.4,Yes,3,1
+L00206,Inner suburb,Detached,763000,,3,2,2023,Good,0.8,No,9,1
+L00173,West island,Detached,739000,135,3,2,1960,Needs work,3.5,No,12,0
+L00719,Inner suburb,Detached,790000,221,5,3,2015,Renovated,0.1,No,6,1
+L01101,Outer suburb,Detached,614000,185,4,4,2012,Good,1.2,Yes,11,0
+L01948,South shore,Condo,491000,129,4,2,1971,Good,2.1,No,4,0
+L01350,Inner suburb,Condo,483000,97,2,2,1984,Renovated,2.0,No,8,0
+L00933,Central,Condo,632000,101,,1,1989,Good,0.5,Yes,6,1
+L01156,Outer suburb,Detached,754000,209,5,3,1986,Good,4.3,Yes,9,0
+L01314,West island,Detached,617000,124,3,1,1953,Good,1.1,No,10,0
+L01114,West island,Detached,815000,157,3,2,2017,Good,3.1,Yes,11,1
+L01678,Central,Condo,547000,104,3,2,1973,Needs work,0.4,Yes,4,0
+L01401,Central,Condo,566000,65,2,2,2009,Good,0.1,No,3,0
+L00024,Central,Condo,883000,117,3,1,2023,Renovated,0.1,No,4,1
+L01674,West island,Townhouse,735000,122,3,2,1965,  Good  ,2.6,Yes,4,0
+L01782,Inner suburb,Condo,382000,73,2,2,1990,Good,0.8,No,3,1
+L00297,Inner suburb,Townhouse,793000,152,4,3,1988,Renovated,1.1,No,9,1
+L00533,Inner suburb,Condo,357000,77,3,2,1971,Needs work,1.9,No,9,0
+L00744,Central,Condo,460000,80,2,1,1972,Needs work,0.1,No,11,1
+L00518,Central,Townhouse,636000,105,3,2,1982,Good,0.9,Yes,7,1
+L01428,Inner suburb,Townhouse,451000,116,4,3,1945,Needs work,1.0,Yes,9,1
+L01549,Outer suburb,Detached,603000,116,4,2,2001,Needs work,1.7,Yes,7,0
+L01779,West island,Detached,493000,123,3,2,1958,Good,3.0,No,2,0
+L01927,Inner suburb,Townhouse,614000,111,3,2,2012,Good,2.0,No,8,0
+L01956,West island,Condo,350000,47,1,1,1985,Needs work,2.7,No,11,0
+L00441,Inner suburb,Detached,N/A,167,4,2,1962,Good,1.5,Yes,5,1
+L01013,Inner suburb,Detached,810000,191,6,3,1971,Needs work,1.3,Yes,1,0
+L01591,West island,Condo,449000,78,2,1,1980,Renovated,3.8,No,5,0
+L00769,South shore,Townhouse,592000,153,4,2,1980,Good,0.5,No,10,0
+L01421,South shore,Detached,817000,207,5,3,2025,Renovated,1.6,No,8,1
+L01751,West island,Townhouse,764000,125,4,2,2015,Good,1.9,Yes,1,0
+L01262,Inner suburb,Townhouse,613000,161,4,2,2020,Needs work,1.3,Yes,7,1
+L00055,South shore,Detached,736000,215,6,3,1990,Needs work,1.9,No,11,0
+L00560,Central,Condo,491000,86,3,3,2010,Needs work,0.1,No,9,1
+L00896,Outer suburb,  Detached  ,695000,235,6,3,1989,Good,2.0,Yes,10,1
+L01707,Outer suburb,Condo,359000,82,2,1,2006,Renovated,1.5,Yes,1,0
+L00316,West island,Condo,423000,103,2,2,1984,Needs work,3.4,No,9,0
+L01930,South shore,Detached,707000,182,4,3,1988,Renovated,2.1,Yes,2,1
+L00438,Inner suburb,Townhouse,577000,125,4,2,1949,Renovated,2.1,No,12,0
+L01801,South shore,Detached,615000,128,3,2,1993,Good,2.7,No,6,1
+L00053,Outer suburb,Detached,753000,254,6,4,1954,Needs work,2.8,No,3,0
+L01626,Central,Condo,543000,87,2,2,1978,Good,0.3,Yes,5,1
+L00846,Central,Condo,438000,73,1,1,2008,Needs work,0.7,No,1,0
+L01188,South shore,Detached,596000,153,unknown,2,2004,Needs work,2.3,Yes,5,1
+L01855,Outer suburb,Townhouse,451000,125,3,2,1979,Good,2.6,Yes,10,0
+L01515,Outer suburb,Detached,391000,96,2,2,2005,Good,2.8,Yes,7,0
+L01837,South shore,Townhouse,571000,144,4,2,1958,Good,1.3,Yes,10,1
+L01570,Central,Condo,617000,89,2,1,2017,Renovated,1.3,No,9,0
+L01247,South shore,Detached,576000,164,4,2,1994,Needs work,2.4,Yes,8,0
+L00867,Inner suburb,Townhouse,584000,134,4,2,1951,Renovated,0.4,Yes,4,1
+L00918,South shore,Detached,617000,183,5,3,1947,Needs work,1.8,Yes,15,0
+L00051,South shore,Townhouse,767000,137,3,2,1997,Good,1.8,No,11,0
+L00476,Outer suburb,Detached,602000,155,4,3,1961,Good,2.9,No,1,0
+L01663,South shore,Detached,843000,208,5,3,1963,Good,2.0,Yes,5,0
+L01483,Outer suburb,Detached,923000,219,5,4,1986,Good,2.9,Yes,2,0
+L01072,South shore,Detached,669000,147,3,2,1980,Good,1.6,Yes,9,0
+L00631,Outer suburb,Detached,466000,124,4,1,1960,Good,3.9,No,10,0
+L01432,South shore,Detached,817000,180,4,2,1955,Needs work,3.2,Yes,4,0
+L00777,South shore,Townhouse,470000,79,1,2,2006,Good,2.1,Yes,12,0
+L00410,Outer suburb,Condo,1985000,103,3,2,2015,Good,3.7,Yes,11,0
+L00475,Outer suburb,Townhouse,616000,149,3,2,1996,Good,3.1,No,1,1
+L00745,West island,Townhouse,916000,164,4,3,2011,Good,1.6,Yes,12,0
+L00785,West island,Townhouse,544000,117,3,1,1949,Needs work,3.7,No,3,0
+L01521,Central,Condo,582000,92,3,2,2012,Renovated,0.2,No,8,1
+L00306,Central,Condo,467000,49,1,1,1996,Good,0.2,No,8,1
+L00376,Central,Condo,494000,84,3,2,2018,Good,0.1,No,8,1
+L00321,Central,Condo,437000,78,1,2,1993,Renovated,1.2,No,11,1
+L00951,Central,Condo,528000,72,1,1,1990,Good,0.3,No,10,0
+L01625,West island,Detached,767000,132,3,2,1994,Good,1.6,Yes,6,0
+L00516,central,Detached,909000,203,4,3,1950,Good,0.3,Yes,4,1
+L00671,South shore,Detached,734000,168,4,2,1970,Good,1.5,No,1,0
+L00490,Outer suburb,Detached,729000,215,5,3,1952,Needs work,2.7,Yes,11,0
+L01947,West island,Detached,854000,209,6,3,2011,Good,2.6,Yes,11,0
+L00106,Central,Condo,438000,75,3,2,2013,Good,0.6,Yes,8,1
+L01925,Outer suburb,Detached,639000,191,4,3,1980,Renovated,2.9,Yes,3,1
+L01017,South shore,Detached,691000,192 m²,4,2,1984,Good,3.2,Yes,7,0
+L01493,West island,Detached,1007000,234,5,3,1971,Needs work,2.9,Yes,3,0
+L00527,West island,Condo,464000,74,2,2,1991,Renovated,0.3,No,8,1
+L01140,South shore,Detached,646000,186,5,3,1953,Needs work,1.6,No,9,0
+L00009,South shore,Condo,403000,85,2,1,2022,Renovated,2.1,Yes,12,1
+L00307,Central,Condo,521000,110,3,2,1972,Good,1.5,No,2,0
+L00171,West island,Detached,722000,133,3,2,1993,Renovated,2.1,Yes,1,0
+L00096,Outer suburb,Detached,652000,134,3,2,2025,Renovated,1.9,Yes,5,0
+L01906,West island,Townhouse,578000,93,1,1,2012,Good,1.7,Yes,6,1
+L00469,Central,Condo,436000,88,3,2,1970,Good,1.1,No,3,1
+L01526,Outer suburb,Detached,716000,,5,2,2004,Good,2.8,Yes,11,0
+L01509,South shore,Townhouse,500000,N/A,4,2,1992,Good,1.8,Yes,2,1
+L00622,Central,Condo,562000,88,2,2,1974,Good,1.5,No,3,0
+L01180,Outer suburb,Condo,,116,3,2,1986,Good,2.3,No,12,0
+L00320,Central,Condo,576000,96,3,2,2000,Needs work,0.5,No,2,0
+L01228,Central,Condo,687000,88,3,2,2000,Good,0.4,Yes,4,1
+L01783,Inner suburb,Condo,449000,75,2,1,1981,Good,2.6,No,12,0
+L00978,Outer suburb,Detached,762000,170,4,3,2014,  Needs work  ,2.6,Yes,1,0
+L00115,Central,Condo,599000,82,2,1,1992,Good,1.6,Yes,4,1
+L00185,Central,Condo,677000,92,2,1,1975,Renovated,1.0,No,2,0
+L00054,Central,Detached,887000,208,5,3,1989,Needs work,0.1,Yes,6,1
+L00463,West island,Detached,670000,172,4,2,1976,Needs work,1.9,Yes,11,0
+L00641,Outer suburb,Condo,299000,74,3,1,1991,Needs work,1.5,No,11,1
+L00820,West island,Detached,1200000,234,6,4,1988,Good,1.2,Yes,5,0
+L01476,Outer suburb,Detached,565000,149,2,3,1963,Needs work,3.7,Yes,12,0
+L01005,West island,Detached,950000,,4,4,1958,Good,2.6,Yes,5,0
+L00693,Outer suburb,Condo,290000,56,2,2,1977,Renovated,2.6,No,12,0
+L00070,Central,Condo,508000,75,1,1,1981,Good,0.6,No,11,1
+L01062,Outer suburb,Detached,690000,178,3,2,1993,Good,3.3,Yes,11,0
+L00648,South shore,Detached,3675000,198,4,3,1984,Good,2.1,Yes,4,1
+L01306,West island,Detached,923000,139,3,2,2008,Renovated,3.9,Yes,11,0
+L01278,West island,Detached,744000,193,4,4,1988,Needs work,2.7,Yes,11,0
+L01489,Inner suburb,Detached,924000,247,6,4,1994,Needs work,1.0,No,7,0
+L01184,Central,Condo,431000,77,1,1,1999,Good,0.1,No,5,1
+L01294,Central,Condo,540000,84,3,1,1987,Good,0.8,Yes,12,0
+L01658,Outer suburb,Detached,647000,187,4,3,1961,Renovated,1.6,Yes,11,1
+L00035,OUTER SUBURB,Townhouse,408000,112,2,2,2020,Needs work,3.5,Yes,10,0
+L01519,Outer suburb,Detached,576000,120,3,2,1979,Good,2.1,Yes,9,0
+L00073,South shore,Detached,509000,113,3,2,2024,Good,1.2,Yes,1,1
+L00250,Central,Condo,518000,67,1,1,1977,Good,0.1,No,7,0
+L01572,Central,Condo,417000,92,1,1,1980,Good,0.2,No,2,1
+L00559,West island,Townhouse,499000,N/A,3,2,1949,Needs work,3.4,Yes,5,0
+L01343,South shore,Condo,384000,67,2,1,1999,Renovated,1.6,Yes,4,1
+L01622,Outer suburb,Townhouse,568000,142,4,2,2014,Needs work,3.9,No,9,0
+L01415,West island,Condo,603000,109,3,2,2004,Good,2.3,No,6,0
+L00158,Central,Condo,698000,90,2,2,1995,Good,0.1,Yes,2,0
+L01513,Outer suburb,Detached,457000,141,3,2,1959,Good,2.5,Yes,6,0
+L01434,South shore,Detached,904000,166,4,3,1954,Good,1.9,Yes,3,0
+L01933,Inner suburb,Condo,487000,104,2,1,2011,Good,1.5,No,3,0
+L00417,South shore,Townhouse,483000,141,3,2,2003,Good,1.8,Yes,9,1
+L00961,Central,Condo,440000,84,3,2,2009,Good,0.5,Yes,2,1
+L01300,West island,Detached,715000,140,4,2,2015,Good,2.8,Yes,2,1
+L00723,Central,Detached,1125000,197,4,2,2022,Renovated,0.3,No,10,1
+L00133,Outer suburb,Detached,689000,166,4,2,2007,Renovated,1.6,Yes,8,1
+L00002,Central,Condo,446000,59,2,1,1995,Renovated,1.5,No,6,1
+L00771,Outer suburb,Condo,372000,74,3,2,2010,Good,2.9,No,8,1
+L00436,Outer suburb,Detached,502000,125,3,2,2025,Needs work,3.2,Yes,2,0
+L00858,Inner suburb,Detached,581000,172,5,4,1979,Renovated,2.1,Yes,4,1
+L00021,Outer suburb,Detached,883000,226,6,3,1996,Good,2.9,Yes,4,1
+L01727,Central,Detached,771000,121,3,2,1946,Needs work,0.7,Yes,2,1
+L00201,Outer suburb,Detached,469000,93,2,1,2016,Good,3.5,Yes,11,1
+L01281,Outer suburb,Detached,685000,199,4,3,1964,Good,unknown,Yes,6,0
+L01578,Outer suburb,Condo,306000,61,2,1,1984,Renovated,3.3,N/A,9,0
+L00301,Inner suburb,Detached,966000,N/A,5,2,2005,Good,1.8,Yes,6,0
+L01840,Central,Condo,640000,94,1,1,2006,Renovated,2.2,Yes,10,0
+L00209,Inner suburb,Detached,722000,172,5,3,1958,Good,0.5,Yes,2,1
+L00981,South shore,Condo,333000,84,3,1,2004,Needs work,2.4,No,2,0
+L00799,outer suburb,Detached,693000,177,5,3,1999,Renovated,2.8,Yes,4,1
+L00208,Central,Condo,385000,86,2,1,1998,Good,0.1,No,5,0
+L00759,Outer suburb,Detached,999000,220,5,3,1960,Renovated,2.9,No,10,0
+L01810,South shore,Detached,949000,200,4,0,1959,Renovated,2.4,Yes,11,0
+L00734,Inner suburb,Townhouse,701000,118,3,2,1997,Good,1.1,Yes,10,0
+L01325,Outer suburb,Condo,517000,109,2,2,2006,Good,2.9 km,No,9,0
+L01436,Central,Condo,"CAD 481,000",73,2,1,1981,Good,1.5,No,7,0
+L00461,South shore,Townhouse,518000,128,4,2,1973,Good,3.4,Yes,12,0
+L00270,West island,Detached,804000,166,4,3,1991,Good,2.5,Yes,10,1
+L00114,Central,Townhouse,751000,N/A,3,2,1965,Good,1.9,No,11,0
+L00030,South shore,Detached,679000,157,3,2,1993,Good,2.0,Yes,4,1
+L00351,West island,Townhouse,658000,134,2,1,1979,Good,2.8,No,11,0
+L01901,Outer suburb,Condo,483000,98,2,1,1992,Good,2.8,Yes,12,0
+L01518,Central,Condo,418000,81,3,2,1970,Good,0.3,No,8,0
+L00931,Central,Condo,683000,93,1,2,1999,Renovated,0.1,Yes,2,0
+L01254,Outer suburb,Townhouse,566000,159,4,2,1962,Good,3.2,No,9,0
+L00539,Outer suburb,Condo,327000,65,3,1,1992,Good,2.6,No,5,1
+L01154,Inner suburb,Detached,861000,190,5,3,2020,Good,2.2,Yes,3,1
+L00103,Outer suburb,Detached,524000,141,2,2,2025,Good,2.8,Yes,8,1
+L01237,Central,Condo,697000,86,1,1,2018,Renovated,N/A,No,8,0
+L00214,Inner suburb,Detached,724000,153,3,2,2012,Good,1.0,Yes,3,0
+L01342,South shore,Townhouse,619000,128,3,2,1970,Renovated,3.2,No,11,1
+L00709,West island,Detached,983000,227,5,3,2012,Good,2.0,Yes,8,1
+L01340,Inner suburb,Condo,275000,50,2,1,2012,Good,1.4,Yes,8,1
+L00941,Inner suburb,Detached,1154000,249,6,4,1958,Good,1.0,No,7,0
+L00763,Outer suburb,Condo,343000,55,2,1,1975,Good,3.2,No,9,0
+L00328,Inner suburb,Condo,530000,73,2,1,2024,Renovated,0.4,No,6,0
+L00592,West island,Detached,520000,155,3,2,1950,Needs work,3.0,Yes,7,1
+L00049,Inner suburb,Detached,846000,182,5,2,1993,Good,1.4,,2,0
+L00347,Central,Detached,1093000,196,4,2,1994,Good,1.2,Yes,6,1
+L00336,South shore,Detached,732000,193,4,3,1970,Renovated,3.2,Yes,8,1
+L00205,Outer suburb,Detached,665000,179,5,3,1978,Good,5.2,Yes,3,1
+L01359,Central,Condo,576000,91,3,1,2009,Good,0.4,No,8,0
+L01035,Central,Condo,659000,76,2,2,2024,Good,0.5,Yes,9,0
+L00412,Inner suburb,Condo,366000,57,2,1,2023,Needs work,0.2,No,9,0
+L01608,West island,Detached,654000,149,4,1,1977,Good,1.5,No,1,0
+L00936,Outer suburb,Detached,650000,168,4,2,1999,Good,2.5,No,2,0
+L01832,South shore,Townhouse,482000,124,3,2,1957,Good,2.0,No,9,0
+L00333,Central,Condo,523000,81,N/A,2,1975,Good,0.4,Yes,7,1
+L01862,Central,Detached,898000,133,2,1,1963,Good,0.9,Yes,10,0
+L01067,Central,Condo,529000,53,1,1,2014,Renovated,0.3,No,11,1
+L00149,South shore,Condo,413000,76,3,1,2003,Good,2.1,Yes,3,1
+L01142,West island,Townhouse,570000,117,2,2,1956,Good,4.3,Yes,8,1
+L01630,West island,Detached,803000,157,3,2,1954,Good,3.1,Yes,8,1
+L00722,Central,Detached,1030000,176,5,2,2020,Good,0.7,Yes,11,1
+L00147,Central,Condo,476000,90,2,3,2008,Good,1.0,Yes,2,0
+L01163,Outer suburb,Detached,599000,148,3,2,1992,Renovated,1.8,Yes,5,1
+L00480,Central,Condo,731000,107,3,2,2022,Good,,No,7,0
+L00166,Inner suburb,Detached,813000,229,4,3,1991,Good,1.4,Yes,3,0
+L01623,West island,Townhouse,562000,124,3,3,1948,Needs work,4.4,No,10,0
+L00156,West island,Condo,574000,98,2,3,2006,Good,3.7,No,8,0
+L00792,Outer suburb,Condo,668000,104,2,2,2025,Renovated,1.6,Yes,1,0
+L00415,South shore,Detached,748000,226,4,4,2001,unknown,1.3,Yes,5,0
+L01886,West island,DETACHED,892000,251,6,3,1991,Good,1.5,Yes,1,1
+L00601,Inner suburb,Condo,342000,84,2,1,1971,Needs work,0.7,No,3,1
+L01943,West island,Detached,960000,253,6,4,1972,Good,2.3,Yes,9,0
+L01411,Central,Condo,848000,116,2,2,1988,Renovated,0.4,No,8,0
+L00789,Outer suburb,Detached,692000,238,5,4,1980,Renovated,4.2,No,2,1
+L01151,Inner suburb,Detached,684000,141,4,2,2016,Good,1.1,Yes,11,0
+L00261,Inner suburb,Condo,464000,108,3,1,1979,renovated,1.2,Yes,2,0
+L00444,South shore,Detached,459000,88,2,2,2014,Good,2.5,Yes,3,1
+L00908,Central,Condo,500000,71,1,1,2022,Good,0.5,No,8,1
+L01511,Outer suburb,Townhouse,790000,170,5,2,1989,Good,2.0,No,9,0
+L01784,West island,Detached,979000,194,4,3,1985,N/A,3.0,Yes,11,0
+L00741,Inner suburb,Condo,321000,47,2,2,1996,Needs work,0.9,Yes,12,0
+L00662,South shore,Detached,635000,164,3,3,1993,Good,2.3,No,6,0
+L01716,Inner suburb,Condo,622000,81,1,1,2013,Renovated,1.8,No,7,0
+L01009,Central,Detached,1080000,-20,5,4,1959,Needs work,0.1,Yes,12,0
+L00855,Inner suburb,Condo,561000,115,3,2,1981,Good,0.8,Yes,12,0
+L00557,Inner suburb,Detached,831000,184,4,3,2023,Good,1.8,Yes,10,0
+L00575,Outer suburb,Townhouse,570000,150,3,3,1986,Good,3.3,No,5,0
+L00342,Inner suburb,Detached,718000,169,4,3,1977,Renovated,1.2,Yes,3,1
+L01330,Central,Condo,666000,89,2,2,2023,Good,1.2,No,10,0
+L00165,Inner suburb,Townhouse,766000,116,4,2,1962,Renovated,1.4,No,2,0
+L01708,Outer suburb,Condo,537000,122,3,2,1981,Good,3.2,Yes,7,0
+L00232,Inner suburb,Townhouse,578000,118,3,2,1996,Needs work,1.4,Yes,2,0
+L00352,South shore,Detached,629000,182 m²,4,3,1991,Needs work,2.8,Yes,10,1
+L01016,Inner suburb,Condo,750000,104,3,2,2009,Good,1.7,No,12,0
+L01654,central,Townhouse,600000,115,3,2,1952,Needs work,1.3,No,10,0
+L01373,South shore,Townhouse,418000,115,3,1,1980,Renovated,2.3,No,12,1
+L00252,Central,Condo,852000,108,3,3,2020,Good,0.7,No,3,0
+L00660,  West island  ,Detached,673000,119,3,3,2025,Renovated,3.0,Yes,4,1
+L00407,Inner suburb,Detached,734000,223,5,4,1974,Needs work,2.0,Yes,11,1
+L01879,West island,Detached,836000,170,4,2,1956,Renovated,2.5,Yes,8,1
+L00043,Central,Condo,417000,99,3,2,1970,Needs work,1.3,Yes,12,1
+L01326,WEST ISLAND,Condo,408000,39,1,1,2022,Renovated,2.6,No,10,0
+L00796,Central,Condo,unknown,106,3,2,2016,Good,0.9,No,11,0
+L01685,Central,Townhouse,614000,105,2,1,1994,Good,1.5,Yes,2,0
+L00571,Outer suburb,Condo,298000,72,2,1,1995,Renovated,2.9,No,1,1
+L01044,Outer suburb,Condo,387000,98,2,2,2004,Needs work,2.9,No,4,0
+L01357,South shore,Condo,375000,47,1,2,1993,Good,1.7,No,3,0
+L00974,Outer suburb,Detached,602000,144,3,2,1983,Good,3.0,Yes,1,0
+L00913,Central,Detached,901000,189,4,3,2020,Good,0.1,Yes,8,0
+L01391,West island,Detached,892000,218,6,3,1968,Good,2.0,Yes,10,1
+L01443,West island,Detached,920000,189,5,3,2004,Good,2.4,Yes,12,0
+L00443,Inner suburb,Condo,318000,42,3,2,2010,Good,1.9,No,10,1
+L01128,Central,Condo,472000,82,2,1,2004,Good,1.8,Yes,7,1
+L00906,South shore,Condo,347000,59,2,2,1994,Needs work,2.0,No,3,1
+L01425,South shore,Condo,391000,66,2,2,2020,Good,24.5,No,6,0
+L00479,Inner suburb,Condo,571000,112,3,2,2019,Good,0.9,No,5,0
+L01363,Outer suburb,Detached,549000,165,4,2,2018,Needs work,1.5,Yes,2,0
+L01194,Inner suburb,Condo,438000,81,2,1,1990,Needs work,2.3,No,6,1
+L01635,South shore,Detached,641000,168,5,3,2002,Good,2.1,Yes,3,1
+L01586,inner suburb,Detached,655000,139,3,2,2017,Needs work,1.6,Yes,6,0
+L01850,Outer suburb,Condo,411000,79,3,3,2003,Renovated,1.7,No,11,0
+L01221,South shore,Detached,531000,139,4,2,1978,Needs work,2.2,No,1,0
+L01123,South shore,Detached,0,175,3,2,2013,Renovated,3.2,Yes,1,0
+L01137,Central,Condo,442000,50,1,2,2014,Good,1.6,No,2,1
+L00089,Inner suburb,Condo,322000,59,2,1,1976,Good,0.3,No,9,1
+L00804,Outer suburb,Detached,702000,226,5,3,1980,Good,2.7,No,4,0
+L00923,South shore,Detached,713000,163,4,3,1971,Needs work,1.4,Yes,6,0
+L00057,South shore,Detached,674000,234,6,3,1946,Good,0.6,Yes,3,1
+L00154,Inner suburb,Detached,835000,176,4,3,1953,Good,,Yes,2,0
+L01910,Central,Condo,827000,101,3,2,2022,Renovated,1.8,No,5,0
+L00411,West island,Condo,519000,104,3,1,1994,Good,1.9,No,6,0
+L00781,Outer suburb,Condo,460000,87,2,2,1999,Good,3.1,No,1,0
+L01525,Inner suburb,Townhouse,605000,177,4,3,1965,Good,1.3,No,5,1
+L00130,West island,Condo,542000,105,2,1,2014,Needs work,2.0,No,11,0
+L01637,Inner suburb,Townhouse,489000,82,2,2,2006,Good,2.0,Yes,10,0
+L00304,Inner suburb,Townhouse,659000,172,4,2,1995,Good,1.1,No,6,1
+L00758,South shore,Townhouse,600000,154,3,2,1993,Needs work,1.1,Yes,10,0
+L00178,Inner suburb,Detached,1094000,202,4,3,2000,Renovated,0.1,no,4,0
+L00581,Outer suburb,Townhouse,582000,116,3,2,2003,Good,2.6,No,2,0
+L00405,Inner suburb,Detached,983000,246,5,4,1967,Renovated,3.0,Yes,7,0
+L01808,Inner suburb,Condo,670000,125,3,3,1992,Renovated,1.0,No,10,0
+L00900,Outer suburb,Townhouse,529000,133,3,2,1976,Good,3.7,No,2,1
+L00132,Central,Condo,413000,56,2,2,1992,Good,0.4,No,7,1
+L00947,West island,Detached,673000,216,5,3,1996,Good,1.8,Yes,11,1
+L00369,Inner suburb,Detached,901000,238,6,4,1947,Good,0.6,Yes,8,0
+L00235,Outer suburb,Detached,476000,145,3,2,1976,Needs work,2.7,No,4,0
+L00465,Inner suburb,Detached,587000,150,4,3,1984,Good,1.2,Yes,10,0
+L00962,West island,Townhouse,779000,135,3,2,2014,Good,3.1,Yes,10,0
+L00311,Inner suburb,Condo,540000,60,2,1,2015,Renovated,1.8,No,3,1
+L01168,Central,Condo,491000,98,2,2,2023,Good,1.9,No,2,1
+L00654,West island,Detached,867000,194,4,3,1978,Renovated,3.4,Yes,11,1
+L00519,Central,Condo,483000,84,2,2,1981,Good,1.8,Yes,10,0
+L01514,Central,Condo,618000,59,1,2,1981,Renovated,1.4,Yes,8,0
+L00865,West island,Detached,1140000,232,6,3,2012,Renovated,3.5,Yes,7,0
+L00093,South shore,Townhouse,634000,141,2,3,1980,Good,2.5,Yes,4,0
+L00264,Inner suburb,Condo,528000,60,1,1,2012,Renovated,1.3,No,7,0
+L00739,Inner suburb,Condo,515000,80,2,1,1988,renovated,2.5,No,6,0
+L01450,Inner suburb,Condo,507000,100,2,2,2014,Good,1.9,No,4,0
+L01735,Central,Condo,470000,73,1,0,2015,Good,1.4,No,8,1
+L01718,Central,Condo,441000,74,2,1,2015,Good,1.3,No,8,1
+L00506,West island,Detached,784000,212,5,4,1993,Needs work,2.7,NO,3,0
+L00343,West island,Townhouse,615000,124,3,2,1975,Good,2.6,No,9,0
+L00111,Inner suburb,Detached,962000,242,5,4,2020,Good,1.5,Yes,9,1
+L01825,Inner suburb,Townhouse,510000,107,2,2,2003,Good,2.2,No,3,0
+L01369,West island,Townhouse,unknown,109,2,2,2003,Good,3.4,Yes,12,0
+L01788,Inner suburb,Condo,378000,65,2,2,2012,Good,2.0,No,3,1
+L00625,South shore,Condo,323000,50,1,1,2002,Good,0.6,Yes,5,0
+L00783,West island,Condo,524000,103,3,1,1998,Good,1.9,No,4,0
+L00815,Central,Detached,536000,123,3,3,1972,Needs work,0.1,Yes,12,0
+L00157,Central,Townhouse,658000,100,3,1,2006,Good,0.1,No,9,1
+L01710,Inner suburb,Condo,464000,96,2,2,1997,Needs work,1.0,Yes,6,0
+L00450,Inner suburb,Condo,344000,44,2,2,1986,Good,0.1,No,10,0
+L00248,Outer suburb,Detached,541000,134,4,2,1965,Needs work,2.0,Yes,2,0
+L00393,Central,Townhouse,534000,90,2,1,1997,Good,0.1,No,3,1
+L00912,Outer suburb,Townhouse,505000,126,3,2,1978,Needs work,2.4,No,5,0
+L00418,South shore,Condo,433000,110,4,2,1998,Good,3.0,No,11,1
+L00212,Central,Condo,349000,N/A,1,1,1999,Good,0.5,No,1,0
+L00423,West island,Condo,358000,49,2,1,1970,Good,2.6,Yes,11,0
+L00143,West island,Detached,685000,155,4,3,1945,Good,2.2,Yes,5,1
+L01372,South shore,Detached,849000,204,5,3,2013,Good,2.0,Yes,1,0
+L01791,Outer suburb,Detached,525000,160,4,2,1987,Needs work,5.0,No,5,1
+L00507,Inner suburb,Townhouse,650000,153,4,3,1972,Good,0.9,Yes,9,0
+L00892,West island,Detached,687000,102,2,1,1997,Renovated,3.2,No,10,0
+L00826,West island,Detached,850000,131,2,3,2000,Renovated,1.7,Yes,4,1
+L01467,Inner suburb,Condo,446000,79,3,2,2010,Good,0.9,Yes,4,1
+L01575,Central,Townhouse,918000,182,4,3,2005,Good,0.9,Yes,1,0
+L01679,Inner suburb,Condo,455000,87,3,2,2016,Good,-3,No,5,0
+L01621,South shore,Townhouse,449000,101,3,2,1970,Good,2.8,Yes,1,0
+L01282,Inner suburb,Townhouse,701000,153,3,2,2021,Good,2.4,Yes,10,0
+L00872,South shore,Condo,407000,115,3,2,1976,Good,3.2,Yes,9,0
+L01668,South shore,Detached,555000,132,3,2,1954,Needs work,1.6 km,No,7,0
+L01508,Central,Townhouse,862000,160 m²,4,2,1988,Good,0.1,No,7,1
+L01638,Outer suburb,Detached,699000,109,3,2,1988,Renovated,3.3,Yes,4,0
+L00994,Outer suburb,Condo,328000,72,1,1,1970,Needs work,4.1,No,8,0
+L00137,West island,Detached,1126000,222,4,3,1984,Good,4.0,Yes,8,0
+L01703,Outer suburb,Detached,1188000,255,6,3,1998,Good,3.9,No,6,0
+L01444,Outer suburb,Condo,466000,110,2,2,2021,Good,3.2,No,7,0
+L00537,West island,Detached,805000,181,4,3,1997,Good,2.8,Yes,6,0
+L00540,Outer suburb,  Detached  ,799000,193,5,2,1970,Good,2.0,Yes,8,0
+L01260,South shore,Detached,464000,101,3,2,1979,Good,2.1,Yes,1,0
+L01499,Outer suburb,Townhouse,326000,74,3,1,1945,Renovated,2.1,No,7,0
+L00997,South shore,Condo,338000,75,3,1,1978,Good,1.9,No,9,0
+L00005,Outer suburb,Detached,830000,205,6,3,1956,Needs work,3.3,Yes,12,0
+L00120,South shore,Townhouse,612000,124,4,3,1997,Good,3.1,Yes,3,0
+L01517,Inner suburb,Detached,964000,176,4,3,2017,Good,1.6,Yes,9,0
+L00689,Central,Condo,695000,94,2,2,1991,Renovated,0.7,No,10,1
+L00670,Outer suburb,Detached,660000,181,4,2,1999,Good,3.2,Yes,11,1
+L00319,South shore,Detached,692000,140,3,2,1964,N/A,1.9,Yes,8,1
+L01859,South shore,Condo,507000,102,3,1,1976,Good,1.1,No,1,0
+L00091,Inner suburb,Detached,900000,196,4,3,2020,Renovated,2.8,Yes,10,0
+L00063,Inner suburb,Condo,455000,82,2,2,2021,Renovated,1.4,No,4,1
+L01741,West island,Townhouse,969000,183,5,2,1988,Good,2.8,No,8,0
+L00849,West island,Detached,734000,167,4,2,1962,Good,2.3,Yes,11,1
+L01918,West island,Detached,694000,130,4,2,2017,Renovated,3.1,No,8,1
+L01838,Outer suburb,Condo,413000,129,3,2,1974,Renovated,3.1,Yes,7,1
+L01958,Outer suburb,Detached,656000,165,5,3,1998,Good,3.4,Yes,3,0
+L00726,South shore,Condo,398000,76,1,1,2002,Good,1.4,No,4,1
+L01651,Inner suburb,Townhouse,881000,156,3,2,2012,Good,1.1,Yes,5,0
+L01244,Inner suburb,Detached,746000,184,5,3,1957,Needs work,1.0,Yes,12,0
+L01724,West island,Townhouse,666000,143,3,1,1974,Renovated,2.3,Yes,9,1
+L00598,West island,Townhouse,590000,101,2,2,1982,Good,2.3,No,3,0
+L01426,West island,Detached,1026000,186,3,3,2020,Good,1.4,Yes,9,0
+L00522,WEST ISLAND,Detached,920000,134,4,2,1964,Renovated,1.8,Yes,6,0
+L01583,Inner suburb,Condo,396000,77,2,1,1976,Good,unknown,No,9,0
+L00022,South shore,Condo,362000,54,unknown,1,1999,Good,0.9,No,9,0
+L00833,Outer suburb,Townhouse,589000,153,3,3,1968,Good,3.1,Yes,1,0
+L01039,Inner suburb,Detached,702000,199,5,3,1955,Good,1.4,Yes,12,1
+L00603,South shore,Condo,331000,94,2,3,2010,Needs work,1.5,No,5,1
+L00802,South shore,Detached,715000,154,3,3,1988,Renovated,1.1,Yes,9,0
+L01599,West island,Detached,764000,234,6,3,1958,Needs work,2.8,Yes,9,0
+L01952,South shore,Detached,655000,151,3,3,1987,Good,0.3,Yes,6,1
+L01660,South shore,Townhouse,525000,125,3,2,1967,Renovated,2.4,Yes,6,1
+L01352,Outer suburb,Detached,750000,182,4,3,1959,Good,2.9,Yes,2,0
+L00685,Inner suburb,Detached,867000,210,5,3,2022,Renovated,0.8 km,Yes,1,1
+L01448,Central,Townhouse,779000,144,4,2,2003,Good,0.9,Yes,10,0
+L01267,Inner suburb,Detached,765000,195,5,3,1969,Needs work,0.1,Yes,3,1
+L00852,Outer suburb,Townhouse,374000,89,2,2,2025,Renovated,3.0,Yes,7,1
+L00395,Inner suburb,Detached,883000,155,4,2,2021,Good,0.9,No,6,1
+L01478,West island,Detached,976000,184,4,2,1993,Renovated,2.2,Yes,4,1
+L01045,Outer suburb,Detached,725000,218,5,3,2017,Good,1.2,Yes,5,0
+L00246,West island,Detached,981000,184,4,3,1996,Renovated,2.8,No,12,1
+L01048,Inner suburb,Detached,574000,182,4,3,,Good,0.5,Yes,12,1
+L00180,South shore,Detached,634000,170,3,3,2023,Renovated,2.4,No,12,0
+L00715,Central,Condo,461000,89,2,1,1981,Good,0.6,Yes,7,1
+L01588,West island,Townhouse,793000,152,2,3,1978,Good,3.9,Yes,10,0
+L00113,Outer suburb,Detached,776000,229,4,3,2014,Good,3.8,Yes,11,0
+L00857,Outer suburb,Condo,382000,57,1,1,2021,Good,3.4,No,6,0
+L01510,Central,Condo,582000,N/A,3,1,2006,Good,0.1,No,4,1
+L00295,Outer suburb,Condo,434000,84,2,2,1995,Good,2.0,No,1,0
+L01329,West island,Detached,763000,139,4,2,1984,Good,3.2,Yes,11,0
+L00926,Outer suburb,Condo,422000,102,2,2,1988,Good,2.4 km,No,5,1
+L01486,Inner suburb,Townhouse,711000,163,3,3,1993,Needs work,2.4,Yes,11,0
+L00482,Inner suburb,  Condo  ,399000,93,2,1,2010,Good,1.5,Yes,11,0
+L00720,South shore,Detached,766000,187,5,3,2018,Renovated,2.0,No,7,0
+L01538,Inner suburb,Condo,583000,100,3,2,1976,Renovated,0.7,Yes,10,1
+L01824,Central,Detached,1123000,191,4,3,2011,Good,0.1,Yes,11,0
+L00750,Outer suburb,Condo,307000,106,2,2,2015,Needs work,3.6,Yes,3,1
+L01403,South shore,Townhouse,609000,122,2,2,2005,Good,2.7,Yes,5,0
+L01311,Outer suburb,Townhouse,492000,146,4,2,1984,Good,2.7,Yes,3,0
+L00657,Central,Condo,484000,79,2,2,2003,Good,1.4,No,3,1
+L00580,Outer suburb,Condo,410000,82,1,2,1996,Good,2.0,No,7,0
+L01622,Outer suburb,Townhouse,568000,142,4,2,2014,Needs work,3.9,No,9,0
+L00478,Outer suburb,Condo,303000,65,1,1,,Good,3.5,No,2,1
+L01076,Central,Condo,471000,55,2,2,2014,Renovated,1.8,Yes,12,1
+L00979,Outer suburb,Townhouse,637000,124,3,3,1979,Renovated,2.8,Yes,2,0
+L00498,Outer suburb,Townhouse,411000,102,1,1,1959,Renovated,3.7,No,4,1
+L01323,Inner suburb,Condo,352000,61,2,2,2004,Good,3.0,No,4,1
+L01120,Outer suburb,Detached,826000,232,6,3,1964,Good,2.9,Yes,6,0
+L01616,Central,Townhouse,566000,99,3,3,1966,Good,1.3,Yes,3,1
+L00714,Outer suburb,Townhouse,757000,134,4,2,2002,Renovated,3.6,No,3,0
+L00309,Central,Condo,548000,86,3,1,1973,Renovated,0.1,No,8,1
+L00561,Central,Condo,490000,87,2,1,2011,Good,0.1,No,6,1
+L00650,Central,Townhouse,1074000,169,5,3,1959,Good,1.4,No,4,0
+L00148,Central,Condo,543000,81,1,1,1985,Good,0.8,No,9,0
+L00474,Central,Townhouse,846000,163,4,2,2017,Good,1.2,No,4,1
+L01393,Outer suburb,Detached,616000,193,5,3,1982,Needs work,2.8,No,11,0
+L01642,West island,Townhouse,707000,144,4,2,1964,Good,1.9,Yes,5,1
+L01084,Outer suburb,Detached,683000,179,4,2,1973,Good,1.7,Yes,11,0
+L00546,West island,Detached,928000,180,4,3,1951,Good,4.1,Yes,2,0
+L01397,Outer suburb,Detached,956000,222,5,3,1982,Needs work,3.3,Yes,11,0
+L01743,Inner suburb,Detached,735000,174,4,3,1981,Good,1.4,No,3,1
+L00922,South shore,Condo,336000,78,2,1,1999,Needs work,2.3,No,2,0
+L00674,Outer suburb,Townhouse,500000,121,3,2,2010,Good,3.9,Yes,11,1
+L01091,South shore,Townhouse,"CAD 549,000",114,2,2,1956,Good,0.9,Yes,3,0
+L00523,Outer suburb,Detached,511000,124,3,3,1977,Good,1.9,Yes,12,0
+L00784,Central,Condo,596000,79,1,1,2024,Good,2.2,Yes,2,0
+L00985,Central,Townhouse,515000,98,3,2,1968,Good,0.6,Yes,3,1
+L01362,Inner suburb,Detached,1112000,214,4,4,2020,Good,0.6,Yes,3,0
+L01475,Central,Townhouse,502000,63,1,1,1979,Good,0.1,No,9,1
+L00928,Inner suburb,Detached,744000,167,3,3,1980,Renovated,1.2,Yes,1,1
+L00573,South shore,Condo,302000,64,1,1,2006,Good,1.9,No,9,0
+L01732,Inner suburb,Townhouse,590000,141,3,2,2008,Good,1.1,Yes,6,1
+L01876,Outer suburb,Townhouse,656000,148,4,2,1956,Renovated,2.3,Yes,7,0
+L00614,Outer suburb,Detached,666000,222,5,4,2002,Good,2.5,No,1,1
+L01382,Inner suburb,Detached,1132000,261,6,4,1959,Good,1.3,Yes,12,0
+L00977,Central,Townhouse,560000,95,2,2,1970,Good,0.9,No,1,0
+L01748,West island,Townhouse,793000,158,4,2,2015,Good,3.8,No,5,0
+L00894,South shore,Condo,479000,97,2,2,1989,Good,3.0,Yes,11,0
+L01647,Inner suburb,Condo,461000,88,2,2,1996,Good,0.8,Yes,8,1
+L00513,Inner suburb,Condo,446000,55,1,1,1985,Renovated,1.3,No,5,0
+L00911,Central,Condo,454000,91,2,2,1993,Good,2.3,Yes,10,1
+L01386,INNER SUBURB,Detached,597000,92,2,2,1962,Renovated,0.8,Yes,1,1
+L01485,Inner suburb,Detached,467000,54,1,1,2009,Renovated,2.0,Yes,6,1
+L00069,Outer suburb,Townhouse,559000,115,3,1,1946,Renovated,3.2,No,7,0
+L00431,South shore,Townhouse,538000,131,4,1,1966,Good,2.0,No,3,1
+L00358,Outer suburb,Townhouse,559000,140,3,3,2010,Renovated,3.0,Yes,11,0
+L00515,Central,Condo,563000,102,2,2,1976,Needs work,0.2,Yes,8,0
+L00619,West island,Detached,980000,202,5,3,1991,Good,2.6,No,1,0
+L01153,Inner suburb,Townhouse,592000,125,3,3,1955,Good,1.4,Yes,2,1
+L01161,Inner suburb,Detached,637000,175,4,3,1946,Good,2.3,Yes,9,1
+L01577,Inner suburb,Condo,521000,111,3,1,2011,Needs work,1.2,Yes,1,0
+L00948,South shore,Detached,706000,984,6,4,1950,Needs work,2.7,No,6,0
+L00716,Central,Condo,500000,90,1,2,2002,Good,1.3,No,5,1
+L01799,South shore,Townhouse,400000,70,1,1,1951,Good,2.7,No,2,0
+L01335,Outer suburb,Townhouse,556000,111,3,3,1996,Good,2.7,Yes,2,0
+L01210,Outer suburb,Detached,714000,209,6,4,2010,Needs work,3.2,No,12,0
+L00216,South shore,Detached,N/A,134,4,2,1958,Renovated,2.3,Yes,8,0
+L00517,Outer suburb,Townhouse,425000,93,2,2,2006,Good,2.4,Yes,7,0
+L01835,South shore,Detached,891000,212,5,3,1953,Good,1.5,Yes,3,1
+L01633,Inner suburb,Condo,491000,69,2,1,2011,Renovated,1.4,Yes,4,1
+L01885,Inner suburb,Townhouse,607000,128,3,1,2007,Good,0.1,  No  ,9,1
+L00942,Central,Condo,518000,114,2,2,2025,Good,1.5,No,12,0
+L01275,Central,Townhouse,988000,152,4,2,2025,Good,0.5,No,3,0
+L00766,West island,Detached,771000,193,4,3,1947,Good,2.4,Yes,6,1
+L00125,Inner suburb,Townhouse,746000,122,3,1,2004,Renovated,0.9,No,2,0
+L01593,Inner suburb,Detached,911000,199,4,3,unknown,Good,1.1,Yes,5,0
+L00310,Inner suburb,Condo,385000,78,2,2,2001,Needs work,1.4,No,2,1
+L00097,Outer suburb,Townhouse,432000,129,-2,2,2012,Good,3.2,Yes,7,1
+L01491,Central,Condo,458000,43,1,1,2020,Good,0.4,No,5,0
+L01819,Outer suburb,Detached,770000,202,4,4,1992,Renovated,N/A,Yes,12,1
+L00520,South shore,Detached,666000,164,4,3,1983,Good,1.7,Yes,4,1
+L00501,South shore,Detached,"CAD 1,066,000",223,6,3,1978,Good,1.7,Yes,1,0
+L00349,West island,Detached,874000,228,5,3,1956,Needs work,4.8,Yes,5,0
+L01272,Outer suburb,Townhouse,556000,110,3,2,2008,Good,3.5,Yes,3,0
+L01166,Inner suburb,Detached,"CAD 786,000",165,3,3,2008,Good,0.8,Yes,11,1
+L01780,South shore,Detached,656000,136,3,2,2011,Good,2.2,No,8,0
+L00108,Outer suburb,Detached,709000,196,5,3,1985,Needs work,3.0,Yes,9,0
+L01361,Inner suburb,Detached,818000,175,4,3,2022,Renovated,0.4,Yes,9,1
+L00666,South shore,Condo,471000,100,3,2,2020,Good,2.4,No,10,1
+L00632,South shore,Detached,834000,-20,4,3,1970,Renovated,2.9,No,10,0
+L01073,Inner suburb,Condo,356000,70,1,1,2022,Good,1.6,No,9,1
+L01286,Central,Condo,"CAD 601,000",59,1,1,2010,Renovated,1.3,No,11,0
+L01960,West island,Detached,735000,144,4,2,1981,Good,0.5,No,4,0
+L01368,South shore,Condo,504000,109,3,2,1974,Good,1.9,No,4,0
+L00294,Inner suburb,Detached,820000,180,5,2,2018,Good,0.6,No,2,1
+L00315,South shore,Detached,743000,274,6,4,2007,Good,1.5,Yes,7,0
+L00364,Central,Condo,579000,96,2,1,1971,Good,0.6,No,8,0
+L00215,Central,Townhouse,725000,123,4,2,1968,Good,0.6,Yes,4,1
+L01503,West island,Townhouse,679000,132,4,1,1997,Good,1.8,Yes,5,1
+L00153,Outer suburb,Detached,507000,135,3,2,1982,Renovated,3.3,Yes,3,1
+L00254,West island,Townhouse,483000,117,2,2,1977,Good,3.1,No,3,0
+L00774,Inner suburb,Detached,682000,132,2,3,2002,Good,0.1,Yes,3,0
+L01902,Outer suburb,Detached,864000,181,4,3,2015,Renovated,2.8,Yes,6,1
+L00853,Central,Condo,571000,59,unknown,2,1982,Renovated,0.6,No,8,1
+L00616,Central,Condo,520000,109,2,1,2099,Renovated,0.6,No,6,1
+L01701,South shore,Detached,343000,69,1,1,1962,Renovated,,Yes,7,1
+L01388,West island,Detached,1035000,237,7,3,1945,Good,2.5,Yes,5,0
+L00090,Outer suburb,Detached,602000,176,3,3,1978,Renovated,2.9,Yes,9,1
+L01192,West island,Condo,474000,103,3,1,1986,Needs work,3.0,No,5,0
+L01684,Central,Condo,469000,51,1,1,2022,Good,0.4,No,6,0
+L00511,Central,Condo,499000,97 m²,3,1,2014,Good,0.1,Yes,8,1
+L00772,Inner suburb,Detached,723000,196,5,3,1954,Needs work,0.1,Yes,5,1
+L01482,Central,Condo,656000,112,3,1,1982,Good,0.6,Yes,12,0
+L00717,South shore,Detached,836000,225,6,3,1995,Renovated,0.2,Yes,10,1
+L01145,Outer suburb,Condo,466000,116,2,3,1994,Renovated,3.2,No,6,1
+L01523,Central,Townhouse,700000,135,3,2,1987,Good,0.8,Yes,5,1
+L01004,Central,Condo,609000,102,2,2,2010,Good,1.9,  No  ,6,1
+L01374,Inner suburb,Townhouse,524000,131,3,3,2019,Good,2.8,No,9,1
+L00755,West island,Detached,879000,214,5,4,1983,Renovated,2.5,Yes,6,1
+L00247,Outer suburb,Detached,540000,151,3,2,1959,Good,4.0,Yes,12,1
+L01589,Central,Condo,573000,62,2,2,1972,Good,0.3,Yes,6,0
+L00458,Inner suburb,Detached,1122000,252,6,2,1978,,0.3,Yes,10,1
+L00203,Outer suburb,Condo,283000,66,1,1,1995,Good,2.7,No,2,0
+L00356,South shore,Detached,761000,206,5,3,1973,Good,1.5,No,4,0
+L01441,South shore,Townhouse,538000,147,3,2,1974,Needs work,2.5,Yes,1,0
+L01624,Central,Condo,653000,106,3,2,1974,Good,0.1 km,Yes,4,0
+L01297,South shore,Townhouse,562000,129,3,2,1951,Renovated,2.5,Yes,11,0
+L00737,Outer suburb,Detached,706000,197,4,3,2018,Good,3.4,Yes,9,0
+L01542,Outer suburb,Detached,615000,154,5,3,2022,Good,3.7,Yes,3,0
+L01734,Outer suburb,Townhouse,392000,131,4,2,1960,Good,2.8,Yes,11,0
+L00088,Inner suburb,Condo,371000,60,3,1,1980,Good,1.1,Yes,2,0
+L00877,South shore,Townhouse,417000,104,2,2,1950,Good,1.0,No,8,1
+L00268,South shore,Townhouse,626000,125,3,1,2005,Good,1.4,Yes,12,0
+L00066,Inner suburb,Detached,672000,176,5,3,1980,Needs work,2.2,Yes,2,0
+L00710,West island,Condo,291000,60,1,2,2011,Good,2.3,Yes,10,1
+L01841,South shore,Detached,772000,153,4,3,1988,Good,1.4,Yes,8,0
+L00050,South shore,Detached,619000,155,4,2,2004,Needs work,2.6,Yes,3,0
+L01274,West island,Detached,794000,146,3,3,1970,Good,2.7,Yes,3,1
+L01762,South shore,Detached,842000,203,4,3,2022,Needs work,2.2,Yes,9,0
+L00366,Central,Detached,887000,178,5,3,2024,Needs work,1.0,Yes,2,0
+L00980,Central,Condo,600000,91,2,3,1986,Good,0.2,No,9,0
+L01308,Central,Condo,638000,112,3,2,2013,Needs work,0.5,No,5,0
+L01225,Central,Condo,788000,114,3,2,2023,Good,1.0,Yes,6,0
+L01451,South shore,Detached,522000,70,1,2,1994,Good,2.6,Yes,6,0
+L00287,West island,Detached,708000,131,2,2,2005,Good,2.9,No,8,0
+L00064,Outer suburb,Townhouse,426000,136,3,2,1980,Good,1.7,No,8,1
+L00084,Central,Condo,583000,71,1,2,2016,Good,0.5,No,4,0
+L00760,Inner suburb,Detached,1167000,267,6,3,2010,Renovated,1.8,Yes,11,1
+L01341,Outer suburb,Detached,501000,117,2,2,2011,Renovated,2.5,Yes,12,0
+L00542,South shore,Condo,444000,,3,1,1975,Renovated,2.2,No,9,0
+L00636,Inner suburb,Detached,661000,128,4,2,1986,Good,1.3,Yes,4,1
+L01671,South shore,Detached,438000,129,3,1,1947,Needs work,3.2,Yes,5,0
+L00100,West island,Condo,394000,39,1,1,2003,Renovated,3.8,Yes,2,0
+L00623,Central,Condo,613000,85,1,1,2004,Good,1.1,Yes,3,0
+L00850,OUTER SUBURB,Detached,682000,165,4,2,2010,Good,2.5,Yes,11,0
+L00718,Central,Condo,442000,87,2,2,2017,Needs work,0.5,No,6,1
+L00184,South shore,Detached,913000,280,6,4,1991,Good,2.6,Yes,5,0
+L01164,West island,Detached,994000,231,5,3,1983,Needs work,3.1,Yes,10,0
+L00245,South shore,Detached,574000,103,3,2,1979,Renovated,2.5,Yes,1,0
+L00029,Outer suburb,Detached,613000,215,5,3,1980,Good,2.4,No,2,0
+L01198,South shore,Townhouse,495000,97,1,2,1965,Renovated,2.1,No,1,0
+L00239,Central,Condo,387000,64,1,1,1995,Good,2.0,No,6,1
+L00995,Central,Condo,818000,113,3,3,2018,Good,0.2,No,3,0
+L01706,South shore,Townhouse,508000,83,2,1,1981,Good,0.9,Yes,6,0
+L01607,Central,Condo,506000,97,2,1,1971,Needs work,0.1,No,2,0
+L01931,South shore,Townhouse,788000,175,4,3,1993,Good,2.4,Yes,7,1
+L01295,West island,Detached,1021000,242,6,4,1996,Good,3.8,Yes,1,0
+L01014,Inner suburb,Condo,414000,85,2,2,1986,Good,0.9 km,No,11,1
+L00731,Outer suburb,Detached,792000,186,5,3,1966,Renovated,3.1,No,2,0
+L00757,Central,Condo,451000,46,2,1,2010,Good,0.9,No,6,0
+L01196,South shore,Detached,724000,151,4,2,2004,Good,1.5,Yes,2,0
+L01396,Central,Condo,438000,52,1,2,1992,Good,0.1,No,12,1
+L00577,West island,Detached,1005000,195,5,4,2008,Good,N/A,Yes,9,0
+L00664,West island,Detached,515000,84,2,2,1973,Good,2.9,Yes,8,0
+L01727,Central,Detached,771000,121,3,2,1946,Needs work,0.7,Yes,2,1
+L00140,Outer suburb,Detached,827000,183,4,3,1977,Good,3.4,Yes,3,0
+L00925,Outer suburb,Detached,545000,219,5,4,1988,Good,4.6,Yes,6,1
+L01883,West island,Detached,592000,103,2,2,1965,Good,1.4,Yes,9,1
+L01949,Inner suburb,Condo,408000,92,2,2,1983,Good,0.9,No,3,1
+L00698,South shore,Condo,402000,82,1,1,1973,Good,3.1,No,7,0
+L00190,Outer suburb,Detached,566000,112,3,2,1994,Good,3.2,No,12,0
+L01882,Inner suburb,Condo,470000,89,1,2,1982,Good,0.7,Yes,2,1
+L00131,South shore,Detached,703000,196,7,4,1978,Needs work,1.2,Yes,2,0
+L01700,West island,Detached,1139000,221,6,2,1960,Renovated,2.7,Yes,12,0
+L01288,Central,Townhouse,896000,159,4,2,1994,Renovated,0.8,Yes,5,1
+L00404,Outer suburb,Detached,473000,110,3,2,2004,Good,3.1,Yes,2,1
+L01341,Outer suburb,Detached,501000,117,2,2,2011,Renovated,2.5,Yes,12,0
+L00945,Inner suburb,Detached,831000,196,6,2,2018,Good,0.7,No,11,0
+L00521,Central,Condo,555000,55 m²,2,1,2019,Renovated,0.4,No,4,0
+L01908,South shore,Condo,402000,100,2,1,1976,Good,2.2,No,10,1
+L01796,Inner suburb,Detached,626000,170,3,3,2024,Good,1.4,Yes,4,1
+L01304,Outer suburb,Detached,654000,195,5,3,1976,Good,3.2,Yes,8,1
+L00161,Central,Townhouse,756000,120,3,2,1990,Good,0.1,Yes,6,0
+L01680,West island,Detached,884000,145,3,3,1996,Renovated,3.2,Yes,4,0
+L01088,Inner suburb,condo,561000,93,2,2,1981,Renovated,1.3,No,1,0
+L00524,West island,Detached,975000,252,6,3,1958,Needs work,1.1,Yes,10,0
+L01488,Inner suburb,Condo,387000,77,3,2,1977,Good,0.3,No,7,0
+L00382,Inner suburb,Condo,345000,78,1,1,1997,Needs work,1.0,No,8,0
+L01749,Outer suburb,Townhouse,606000,156,5,3,1975,Good,3.4,No,2,0
+L00079,Outer suburb,Detached,577000,117,3,2,2003,Needs work,2.7,Yes,8,0
+L01666,Inner suburb,  Detached  ,1110000,266,6,4,1978,Good,1.1,No,9,1
+L00742,Inner suburb,Detached,557000,177,5,2,1961,Good,0.5,No,2,1
+L01242,West island,Detached,840000,207,5,3,1949,Good,1.9,Yes,7,1
+L00611,Inner suburb,Detached,713000,150,4,3,2008,Good,0.4,Yes,7,1
+L00117,Inner suburb,Townhouse,734000,130,3,2,1998,Good,0.4,unknown,4,0
+L00260,South shore,Condo,383000,86,2,1,1977,Good,1.9,Yes,7,1
+L01074,South shore,Detached,787000,208,5,3,1967,Good,2.0,Yes,4,1
+L00146,South shore,Detached,689000,179,-2,2,2019,Renovated,1.7,Yes,1,1
+L00109,South shore,Detached,332000,54,3,1,1955,Needs work,1.9,No,1,0
+L01063,Inner suburb,Condo,328000,54,2,2,2000,Good,0.1,No,5,1
+L00119,West island,Detached,560000,133,3,2,2008,Good,3.2,Yes,7,1
+L01683,Inner suburb,Detached,668000,145,3,3,1961,Renovated,2.6,No,1,1
+L01038,Central,Condo,534000,55,2,2,2006,Renovated,2.2,No,11,0
+L00199,Inner suburb,Townhouse,620000,484,3,3,1994,Renovated,0.4,Yes,2,1
+L01837,South shore,Townhouse,571000,144,4,2,1958,Good,1.3,Yes,10,1
+L00747,South shore,Condo,326000,77,1,1,2018,Needs work,1.7,No,8,1
+L01554,Inner suburb,Condo,373000,44,1,1,1998,Good,1.4,No,5,0
+L00597,Outer suburb,Townhouse,359000,114,1,2,1959,Needs work,-3,No,1,1
+L01220,West island,Detached,1233000,232,5,4,2011,Renovated,2.0,No,1,0
+L01863,Inner suburb,Detached,943000,201,4,3,1980,Good,1.5,Yes,9,1
+L01052,Inner suburb,Detached,691000,138,3,1,1988,Renovated,1.5,Yes,2,1
+L01909,Central,Townhouse,769000,unknown,3,2,1970,Renovated,1.7,No,7,1
+L01581,Outer suburb,Townhouse,494000,127,3,1,1996,Good,2.4,No,7,1
+L00406,South shore,Condo,348000,61,2,1,2008,Needs work,0.1,No,1,0
+L00736,Outer suburb,Condo,297000,68,2,1,2024,Needs work,2.9,No,11,1
+L01141,Central,Condo,358000,66,2,1,1973,Needs work,0.1,No,2,1
+L00292,Central,Detached,641000,113,2,2,1985,Needs work,0.3,Yes,1,1
+L00743,Central,Townhouse,751000,119,3,2,1977,Good,1.2,No,12,1
+L01536,South shore,Condo,334000,103,2,3,1986,Good,2.2,No,11,0
+L00736,Outer suburb,Condo,297000,68,2,1,2024,Needs work,2.9,No,11,1
+L00634,Central,Condo,"CAD 529,000",92,2,1,1998,Good,0.1,No,11,0
+L01346,South shore,Detached,687000,180,4,3,2022,Good,1.8,Yes,1,1
+L01270,Central,Detached,1310000,229,6,3,2007,Good,0.1,Yes,9,0
+L00811,South shore,Detached,1061000,244,6,4,2010,Good,1.7,Yes,10,0
+L01407,South shore,Detached,786000,206,4,3,2020,Good,2.2,Yes,8,0
+L01086,Inner suburb,Townhouse,581000,152,4,3,1976,Needs work,0.6,No,8,0
+L01634,Outer suburb,Detached,520000,131,N/A,2,2023,Good,3.5,Yes,1,1
+L00031,Outer suburb,Detached,812000,219,5,3,1958,Good,2.5,Yes,7,0
+L01888,Central,Condo,766000,93,2,2,2001,Good,1.4,Yes,1,0
+L00016,South shore,Condo,366000,79,2,1,2016,Good,2.7,Yes,11,1
+L00033,Outer suburb,Condo,285000,68,1,1,1990,Good,2.0,No,11,0
+L00633,South shore,Townhouse,482000,101,3,2,1954,Renovated,0.7,No,4,1
+L01312,Inner suburb,Townhouse,465000,102,3,3,1956,Needs work,1.8,Yes,1,0
+L00271,South shore,Townhouse,697000,130,4,2,2014,Renovated,2.5,No,1,0
+L01203,West island,Detached,793000,199,5,3,2008,Good,1.3,Yes,10,1
+L00895,Central,Condo,483000,39,1,1,2004,Good,1.2,No,4,0
+L01339,Outer suburb,Townhouse,"CAD 379,000",82,2,1,2003,Good,3.7,Yes,7,0
+L00805,Inner suburb,Townhouse,574000,169,4,3,2003,Good,1.5,No,12,1
+L00878,south shore,Townhouse,442000,81,2,1,1981,Good,1.3,Yes,5,0
+L00893,Inner suburb,Townhouse,749000,147,4,2,2017,Good,0.2,Yes,3,1
+L01820,West island,Detached,839000,165,4,3,1992,Good,2.6,Yes,5,1
+L01940,South shore,Detached,536000,134,3,2,1968,Good,2.9,Yes,4,1
+L01733,Central,Condo,662000,115,3,2,1980,Good,0.1,No,9,1
+L01430,South shore,Townhouse,402000,104,3,2,1949,Good,2.5,Yes,10,0
+L01669,Outer suburb,Townhouse,577000,176,4,3,1973,Good,2.7,Yes,5,0
+L00703,Outer suburb,Townhouse,428000,91,2,2,2016,Good,2.8,No,3,1
+L01087,Central,Condo,519000,109,3,1,1976,Good,0.1,No,3,0
+L00840,Inner suburb,Townhouse,681000,158,4,2,2006,Good,1.7,No,6,1
+L01227,Central,Condo,598000,105,2,2,1976,Good,0.1,No,7,1
+L01301,Inner suburb,Condo,395000,63,2,1,1995,Good,3.2,No,8,1
+L00179,Inner suburb,Townhouse,577000,147,3,2,1951,Needs work,0.6,No,5,0
+L01543,Outer suburb,Condo,332000,82,1,1,2004,Good,3.1,No,5,1
+L01764,Inner suburb,Detached,692000,242,6,3,1951,Renovated,1.0,  Yes  ,10,1
+L01479,South shore,Detached,469000,117,3,2,1951,Renovated,2.1,Yes,4,1
+L01116,Central,Condo,502000,98,3,1,2007,Needs work,1.7,Yes,10,1
+L00712,Central,Townhouse,895000,154,4,3,1947,Good,0.9,Yes,10,0
+L00814,Outer suburb,Detached,636000,204,4,3,1947,Good,2.4,Yes,9,1
+L01429,Central,Condo,558000,88,1,1,1998,Renovated,0.6,No,4,1
+L00675,Outer suburb,Detached,729000,172,5,3,1987,Good,3.7,,6,0
+L00534,South shore,Townhouse,469000,94,2,1,2025,Good,2.2,Yes,10,0
+L01552,Outer suburb,Detached,804000,247,6,4,2005,Renovated,2.8,Yes,1,1
+L01871,Central,Townhouse,793000,98,2,1,1994,Renovated,0.6,No,5,0
+L00530,Inner suburb,Townhouse,483000,105,4,1,1964,Needs work,0.2,Yes,2,0
+L01226,Outer suburb,Detached,616000,154,4,2,2021,Good,2.6,Yes,12,0
+L01181,South shore,Detached,628000,164,2,3,2022,Renovated,1.3,Yes,3,1
+L00015,Outer suburb,  Detached  ,727000,171,5,3,1969,Good,3.3,Yes,3,0
+L00065,Outer suburb,Condo,598000,91,2,1,2015,Renovated,2.4,No,2,0
+L01130,Outer suburb,TOWNHOUSE,312000,113,3,3,2006,Needs work,2.5,Yes,9,1
+L01230,Outer suburb,Detached,559000,202,4,2,1951,Good,4.5,Yes,1,1
+L01218,Central,Detached,961000,153,4,2,2007,Renovated,2.2,Yes,4,1
+L00934,Outer suburb,townhouse,753000,147,3,1,1981,Renovated,2.2,Yes,9,1
+L00371,Inner suburb,Condo,283000,49,1,2,2017,Needs work,0.9,No,3,1
+L00435,South shore,Detached,810000,221,6,3,1986,Good,0.7,Yes,6,1
+L01344,Outer suburb,Townhouse,725000,149,5,3,2021,Renovated,4.2 km,No,11,0
+L01894,Inner suburb,Townhouse,571000,121,4,2,1996,Good,1.6,No,10,1
+L00285,South shore,Townhouse,771000,172 m²,4,3,1951,Needs work,1.0,No,12,0
+L01185,Outer suburb,Condo,350000,60,2,1,1991,Renovated,2.4,No,9,0
+L01955,Outer suburb,Detached,710000,179,5,3,1994,Good,2.5,No,4,0
+L01544,West island,Detached,751000,201,5,4,1958,Good,2.6,No,8,1
+L01556,South shore,Detached,555000,174,4,3,2024,Needs work,1.6,No,5,0
+L00543,Central,Condo,587000,70,2,2,2013,Renovated,0.6,No,1,1
+L01899,South shore,Detached,635000,184,5,3,2014,Needs work,1.5,Yes,6,1
+L00388,Outer suburb,Detached,503000,146,3,2,1955,Needs work,2.3,No,8,0
+L00832,Central,Condo,479000,63,2,1,2024,Good,0.1,No,7,1
+L01571,Central,Condo,579000,102,3,2,1980,Good,0.8,No,5,0
+L01356,West island,Condo,473000,87,2,2,1992,Good,3.6,No,7,0
+L00502,Outer suburb,Townhouse,442000,115,2,2,1954,Good,2.7,No,5,1
+L00504,Inner suburb,Condo,272000,42,1,1,1992,Needs work,unknown,No,6,0
+L00486,Inner suburb,Detached,989000,220 m²,5,3,2024,Renovated,0.3,Yes,5,1
+L00484,Inner suburb,Condo,484000,100,3,1,1990,Needs work,1.6,No,12,1
+L01424,Inner suburb,Condo,513000,77,3,2,2017,Good,2.2,Yes,9,1
+L00447,Inner suburb,Detached,1005000,256,6,4,1961,Renovated,0.1,Yes,4,1
+L01389,South shore,Condo,408000,92,2,2,1978,Good,3.0,Yes,3,0
+L00362,Outer suburb,Detached,770000,195,4,2,1979,Renovated,4.0,Yes,7,0
+L00054,Central,Detached,887000,208,5,3,1989,Needs work,0.1,Yes,6,1
+L01867,Inner suburb,Condo,517000,75,2,1,2009,Renovated,23.3,No,3,0
+L01785,Central,Condo,463000,50,1,1,2018,Good,0.4,Yes,3,1
+L00112,Central,Condo,533000,62,1,1,2002,Renovated,1.0,No,9,0
+L00638,South shore,Detached,515000,62,1,1,2024,Good,1.1,No,6,1
+L00018,Outer suburb,Condo,438000,113,N/A,2,1984,Renovated,3.7,No,4,0
+L00488,Outer suburb,Detached,932000,263,6,3,2001,Renovated,2.3,Yes,8,0
+L00275,Inner suburb,Townhouse,730000,190,4,3,2024,Needs work,1.6,Yes,4,0
+L00615,Outer suburb,Townhouse,405000,106,2,1,1961,Renovated,3.1,Yes,8,1
+L01435,Outer suburb,Townhouse,499000,164,4,3,1992,Renovated,2.7,Yes,6,1
+L01713,Central,Condo,511000,61,1,1,2000,Needs work,0.1,No,4,1
+L00210,Outer suburb,Townhouse,620000,143,3,2,1964,Renovated,3.0,No,3,0
+L01959,Central,Condo,561000,107,2,2,2020,Good,0.3,No,5,1
+L00098,Outer suburb,Detached,610000,154,3,2,1985,Good,4.7,Yes,2,0
+L01058,Central,Condo,546000,82,2,1,2018,Good,0.2,No,4,0
+L01531,Inner suburb,Townhouse,490000,136,3,2,2011,Needs work,1.4,Yes,4,1
+L00678,Central,Condo,555000,93,2,1,1974,Good,0.6,No,9,1
+L00041,Central,Townhouse,608000,136,4,2,1994,Needs work,0.9,Yes,4,1
+L00495,Outer suburb,Detached,588000,148,4,2,2019,Good,2.8,Yes,2,1
+L01328,Inner suburb,Detached,803000,129,3,2,1952,Good,1.8,Yes,3,0
+L00696,Outer suburb,Condo,302000,67,1,1,1994,Good,2.1,Yes,2,0
+L00859,Outer suburb,Condo,328000,95,3,2,1981,Good,3.3,No,5,1
+L00095,Inner suburb,Detached,848000,188,5,3,2004,Needs work,1.4,Yes,12,0
+L00302,Outer suburb,Condo,407000,94,3,2,2012,Good,2.0,No,2,0
+L01912,Central,Condo,564000,76,2,2,1972,Good,1.2,No,1,0
+L00473,West island,Townhouse,644000,133,3,2,1971,Good,3.2,Yes,11,0
+L01887,Outer suburb,Detached,957000,868,5,3,1988,Good,2.8,Yes,9,0
+L01890,South shore,Townhouse,683000,113,3,2,2020,Renovated,2.6,Yes,2,0
+L01263,South shore,Detached,677000,157,3,4,2002,Good,3.4,Yes,9,0
+L00134,Central,Condo,295000,53,2,1,1973,  Needs work  ,1.0,No,12,1
+L01453,Outer suburb,Condo,418000,94,2,2,1984,Good,2.6,Yes,6,0
+L00189,West island,Townhouse,422000,92,2,1,1973,Good,2.4,No,12,1
+L01291,West island,Townhouse,675000,135,3,2,1958,Renovated,3.3,No,3,1
+L00339,South shore,Townhouse,586000,129,3,1,1980,Good,2.9,Yes,7,0
+L00643,South shore,Townhouse,477000,118,2,2,2011,Good,2.0,Yes,2,0
+L01682,Inner suburb,Condo,340000,68,2,1,2024,Good,2.2,No,11,1
+L00004,Central,detached,1070000,209,5,3,1983,Good,0.1,No,5,1
+L00168,Outer suburb,Townhouse,624000,176,4,3,1977,Good,2.9,Yes,3,0
+L00556,Inner suburb,Detached,975000,265,6,4,1975,Good,1.0,Yes,5,1
+L00996,Inner suburb,Townhouse,606000,116,3,2,1967,Renovated,0.1,No,10,1
+L01171,West island,Townhouse,635000,129,3,1,1996,Needs work,3.0,Yes,12,0
+L01737,Inner suburb,Townhouse,753000,154,4,3,2009,Good,1.5,Yes,4,1
+L01924,Inner suburb,Detached,786000,199,5,3,1988,Good,2.7,Yes,9,0
+L01461,Central,Condo,589000,95,1,2,1982,Good,1.7,No,7,0
+L00993,West island,Condo,536000,99,2,1,2022,Needs work,3.5,No,12,0
+L01893,Central,Condo,405000,63,2,1,1986,Good,1.1,No,7,0
+L00378,Inner suburb,Condo,327000,51,1,1,2001,Good,0.1,No,5,0
+L01563,Inner suburb,Detached,745000,156,4,3,1986,Good,0.7,Yes,10,1
+L01378,Outer suburb,Condo,322000,85,2,2,1981,Good,2.5,No,7,1
+L01650,Outer suburb,Detached,527000,153,4,2,1972,Good,2.9,Yes,10,1
+L00969,West island,Townhouse,803000,168,4,2,1957,Renovated,4.1,No,6,1
+L00609,South shore,Detached,502000,137,3,2,1964,Good,0.9,Yes,8,1
+L00701,Outer suburb,Detached,531000,195,5,3,1973,Needs work,3.7,Yes,2,0
+L01487,Inner suburb,Townhouse,462000,136,3,2,1953,Good,0.2,No,4,1
+L00355,West island,Detached,1086000,185,5,3,1954,Renovated,3.6,Yes,3,0
+L01264,Inner suburb,Detached,726000,170,4,3,1965,Renovated,2.5,Yes,2,1
+L01217,West island,Townhouse,656000,155,4,3,2005,Needs work,1.6,No,7,0
+L01574,Central,Townhouse,876000,107,unknown,2,2016,Renovated,0.1,No,12,0
+L01025,Inner suburb,Townhouse,unknown,119,2,2,1975,Needs work,2.6,No,1,0
+L00959,Central,Condo,652000,115,4,2,2004,Good,0.1,No,8,0
+L01712,Central,Condo,547000,92,N/A,1,1987,Good,0.1,No,9,0
+L01302,Outer suburb,Townhouse,671000,155,4,2,2004,Good,4.5,No,3,0
+L01379,West island,Townhouse,727000,156,4,3,1951,Good,3.3,Yes,11,1
+L01002,Inner suburb,Condo,325000,68,2,1,1981,Good,1.5,Yes,10,1
+L00665,Inner suburb,Detached,827000,164,3,2,1946,Needs work,1.7,Yes,1,0
+L00845,Outer suburb,Condo,335000,92,1,1,2001,Needs work,2.1,No,2,0
+L01532,Outer suburb,Detached,710000,179,3,4,2003,Renovated,3.8,Yes,3,0
+L00574,Inner suburb,Detached,1109000,245,6,3,2014,Good,1.6,Yes,9,1
+L00331,Inner suburb,Detached,551000,N/A,2,2,2017,Good,1.2,No,6,1
+L00526,West island,Detached,862000,169,4,3,1949,Needs work,2.5,Yes,3,0
+L01257,Outer suburb,Townhouse,unknown,133,4,2,1966,Good,2.8,No,5,1
+L00332,Outer suburb,Detached,750000,229,5,4,1998,Good,2.1,Yes,6,0
+L01202,South shore,Detached,,165,5,3,1977,Renovated,1.5,Yes,8,1
+L00843,West island,Condo,388000,63,2,1,1977,Good,2.9,No,12,1
+L01805,Inner suburb,Condo,431000,87,2,1,1986,Good,1.3,No,3,1
+L01729,West island,Detached,816000,221,5,3,1998,Good,24.3,No,4,0
+L00595,Inner suburb,Detached,923000,179,4,3,1960,Good,2.0,Yes,8,0
+L00968,Inner suburb,Condo,430000,58,2,1,2025,Renovated,0.4,Yes,12,1
+L01370,Outer suburb,Detached,507000,156,4,2,1974,Renovated,3.5,Yes,12,1
+L00138,Outer suburb,Detached,639000,148,3,2,1950,Good,2.6,Yes,3,1
+L00762,Outer suburb,Townhouse,628000,145,4,2,1994,Good,1.6,Yes,10,0
+L01874,South shore,Townhouse,643000,140,4,2,1984,Renovated,0.6,Yes,8,0
+L00408,Central,Townhouse,868000,113,2,1,2008,Good,2.4,No,3,0
+L01020,Inner suburb,Townhouse,582000,109,3,2,2008,Good,1.6,Yes,12,0
+L00361,Outer suburb,Townhouse,456000,125,3,2,1967,Needs work,2.3,Yes,11,0
+L00728,Inner suburb,Townhouse,640000,,3,2,2004,Good,1.1,No,2,0
+L01541,Central,Condo,408000,39,1,1,1995,Renovated,1.5,No,12,1
+L01354,Inner suburb,Townhouse,863000,116,2,3,1980,Renovated,0.3,No,8,0
+L01104,West island,Condo,398000,64,1,2,2017,Good,2.9,No,1,0
+L01253,Inner suburb,Detached,614000,179,4,3,1979,Good,0.8,Yes,5,1
+L01251,South shore,Detached,634000,198,4,3,1984,Needs work,2.1,Yes,6,1
+L00308,Inner suburb,Condo,575000,99,2,2,1971,Good,0.7,No,11,0
+L01849,West island,Condo,411000,60,2,1,1979,Good,1.8,No,3,1
+L00576,Outer suburb,Detached,"CAD 724,000",170,4,2,1948,Good,2.9,No,11,0
+L00380,Central,Detached,932000,183,5,3,1992,Good,0.7,Yes,4,1
+L00800,West island,Detached,712000,153,4,2,1971,Good,2.4,No,10,1
+L00952,Central,Condo,492000,108,2,1,1972,Needs work,0.1,No,9,0
+L01241,Inner suburb,Detached,857000,204,4,4,1998,Good,0.1,Yes,11,1
+L01870,South shore,Detached,691000,202 m²,5,3,1955,Good,1.2,Yes,5,0
+L00949,Inner suburb,Townhouse,639000,unknown,4,2,2025,Good,2.1,Yes,2,1
+L00226,South shore,Detached,863000,245,7,3,2003,Renovated,2.6,Yes,8,1
+L00679,South shore,Detached,854000,206,5,3,2023,Renovated,1.6,Yes,9,0
+L00830,Inner suburb,Detached,905000,220,6,2,1949,Good,2.7,No,1,0
+L01313,Inner suburb,Condo,"CAD 419,000",98,3,2,2001,Needs work,0.1,No,1,0
+L00384,Outer suburb,Townhouse,670000,170,5,2,1976,Good,3.5,Yes,1,0
+L01516,Inner suburb,Detached,727000,188,4,2,1966,Good,0.5 km,Yes,1,0
+L01418,Central,Condo,546000,73,1,2,2000,Good,0.1,No,9,1
+L00472,  Outer suburb  ,Townhouse,673000,161,4,2,2001,Good,3.1,Yes,10,0
+L01769,West island,Condo,514000,86,2,1,1999,Good,2.7,No,6,0
+L01090,South shore,  Townhouse  ,407000,136,3,2,2000,Needs work,2.4,Yes,7,1
+L01686,South shore,Detached,547000,101,2,1,1959,Good,3.0,Yes,2,1
+L01290,Outer suburb,Townhouse,554000,91,3,2,1989,Renovated,3.1,Yes,12,0
+L00067,West island,Townhouse,538000,137,3,1,1985,Renovated,unknown,Yes,6,1
+L00253,Outer suburb,Detached,774000,187,5,4,1992,Good,4.4,Yes,8,0
+L00017,West island,Townhouse,609000,95,2,2,1968,Renovated,3.3,Yes,8,0
+L00462,Central,Condo,659000,74,2,2,2025,Renovated,0.5,No,8,0
+L00223,Inner suburb,Condo,330000,62,1,2,2009,Good,1.9,Yes,2,0
+L01612,Inner suburb,Detached,643000,142,3,2,1954,Renovated,1.1,Yes,2,1
+L01233,Outer suburb,Condo,368000,97,3,1,1991,Good,2.6,No,3,1
+L01258,Outer suburb,Detached,727000,139,2,2,2007,Good,2.4,Yes,10,0
+L01235,Outer suburb,Detached,984000,206,5,3,2004,Good,2.3,Yes,4,0
+L00920,Central,Condo,365000,68,3,1,2099,Good,0.7,Yes,6,1
+L00847,Outer suburb,Detached,925000,154,3,2,2024,Good,3.2,Yes,1,0
+L01023,South shore,Detached,809000,191,5,3,1976,Renovated,2.4,No,7,0
+L01416,South shore,Condo,451000,80,3,2,2012,Good,2.0,No,10,0
+L01865,Central,Townhouse,726000,136,4,2,1963,Needs work,0.1,Yes,5,0
+L01809,Central,Detached,1100000,250,6,3,2006,Renovated,0.4,Yes,2,1
+L01000,South shore,Condo,327000,53,1,1,2015,Renovated,2.0,Yes,3,0
+L01596,West island,Condo,421000,77,1,1,2009,Renovated,1.9,Yes,1,1
+L01293,West island,Detached,839000,164,4,2,2010,Needs work,2.8,No,15,0
+L01649,Outer suburb,Detached,777000,169,5,3,N/A,Good,4.0,Yes,12,0
+L00874,Inner suburb,Condo,364000,79,2,2,1973,Needs work,1.3,Yes,10,0
+L00882,South shore,Detached,700000,224,5,3,2025,Needs work,3.1,No,12,1
+L01007,West island,Detached,"CAD 834,000",189,5,2,2012,Renovated,3.7,Yes,10,0
+L01494,Central,Townhouse,883000,N/A,3,2,1971,Good,0.5,No,10,0
+L00283,Outer suburb,Townhouse,455000,139,3,2,1963,Good,3.9,Yes,1,0
+L01632,South shore,Detached,621000,87,2,2,1988,Renovated,2.5,Yes,5,0
+L01390,West island,Detached,803000,162,4,2,1947,Needs work,2.1,No,2,0
+L01454,Central,Condo,573000,91,2,1,2018,Needs work,0.5,No,5,0
+L00795,Inner suburb,Townhouse,351000,96,2,2,2007,Good,0.1,Yes,11,1
+L00578,Central,Condo,650000,107,2,2,2001,Good,1.6,No,12,1
+L00582,Inner suburb,Townhouse,752000,150,4,2,2000,Good,1.1,Yes,2,0
+L00011,Central,Detached,967000,142,3,3,1993,Good,0.1,Yes,5,1
+L00034,South shore,Townhouse,382000,119,3,2,1980,Needs work,0.8,No,9,1
+L00167,South shore,Condo,475000,132,2,2,1988,Good,2.1,No,2,1
+L00006,West island,Detached,754000,150,3,3,1987,Needs work,1.9,Yes,11,0
+L01464,West island,Condo,499000,95,2,2,1974,Renovated,1.3,No,12,0
+L00829,Central,Condo,572000,85,2,1,1989,Good,1.1,No,8,0
+L00105,Central,Condo,464000,82,2,1,2011,Good,0.9,No,2,0
+L01195,Outer suburb,Townhouse,521000,N/A,2,2,1964,Renovated,4.9,No,6,0
+L00842,Central,Condo,497000,62,3,2,2012,Good,0.5,Yes,5,1
+L00794,South shore,Townhouse,557000,129,2,2,1976,Needs work,1.7,No,10,0
+L00094,South shore,Detached,789000,205,5,2,2020,Good,2.8,Yes,3,1
+L00973,Inner suburb,Detached,1212000,222,6,4,1993,Good,1.5,Yes,4,0
+L01921,Central,Condo,489000,77,2,2,1971,Good,0.6,No,2,0
+L00868,Inner suburb,Townhouse,422000,111,4,2,1994,Good,0.4,No,8,1
+L00282,South shore,Condo,294000,55,2,2,2017,Good,2.1,Yes,1,1
+L00778,West island,Condo,560000,89,1,2,2016,Good,1.3,No,1,0
+L01206,West island,Condo,642000,103 m²,3,2,1977,Good,2.7,Yes,1,0
+L01333,South shore,Townhouse,446000,96,3,2,1954,Good,0.9,Yes,2,0
+L00242,Outer suburb,Condo,342000,47,2,1,1991,Good,2.7,Yes,12,0
+L00337,Outer suburb,Detached,682000,200,5,3,2024,Good,3.6,No,2,1
+L01504,Outer suburb,Detached,744000,216,4,3,1985,Good,3.5,Yes,5,1
+L00456,West island,Detached,796000,197,5,2,1968,Good,2.8,Yes,7,1
+L00753,Central,Condo,430000,41,1,1,2011,Good,1.2,No,11,0
+L00374,Inner suburb,Detached,988000,213 m²,5,3,1966,Good,1.2,Yes,1,0
+L01652,South shore,Condo,321000,71,2,1,1986,Good,1.8,No,11,0
+L00812,South shore,Townhouse,372000,130,3,1,1986,Needs work,1.4,Yes,11,1
+L00385,West island,Condo,777000,106,3,2,N/A,Renovated,2.1,No,11,0
+L01778,Outer suburb,Townhouse,357000,97,3,2,1992,Good,2.0,Yes,7,0
+L00453,Central,Condo,643000,125,3,2,1970,Good,0.2,Yes,7,0
+L01055,  Inner suburb  ,Condo,378000,47,1,1,1971,Good,3.3,Yes,6,0
+L00150,Inner suburb,Condo,487000,68,3,3,1976,Needs work,0.1,No,4,0
+L00697,Inner suburb,Detached,485000,95,2,2,1945,N/A,0.3,Yes,6,1
+L01358,Central,Condo,420000,40,1,1,2004,Renovated,1.6,Yes,2,1
+L00562,Central,Condo,333000,44,1,1,1970,Renovated,1.5,Yes,7,1
+L00669,Inner suburb,Detached,925000,212,5,3,2002,Needs work,1.8,Yes,12,0
+L01053,Inner suburb,Detached,807000,175,3,3,1973,Renovated,1.9,Yes,6,1
+L01360,Inner suburb,Condo,439000,80,2,1,1984,Renovated,2.5,Yes,8,1
+L01109,Central,Condo,580000,103,3,2,2022,Good,1.1,No,10,0
+L00599,Central,Condo,462000,99,3,2,2006,Good,0.1 km,No,12,1
+L00230,Outer suburb,Detached,,171,4,3,2014,Good,2.8,Yes,3,0
+L00905,Outer suburb,  Townhouse  ,616000,152,4,2,1990,Good,3.1,Yes,12,0
+L00740,South shore,Condo,464000,74,2,2,1973,Good,1.1,Yes,11,0
+L00532,Inner suburb,Townhouse,524000,99,3,2,1945,Renovated,1.2,Yes,9,1
+L00326,Outer suburb,Townhouse,477000,162,3,3,1956,Needs work,2.2,Yes,8,1
+L00659,West island,Townhouse,779000,129,3,2,1982,Renovated,1.9,Yes,12,0
+L01937,Central,Townhouse,708000,150,3,3,1987,Good,0.9,Yes,11,0
+L01547,West island,DETACHED,666000,120,3,2,1987,Renovated,3.1,Yes,12,0
+L01691,South shore,Condo,426000,93,3,1,2024,Good,1.9,No,5,1
+L00019,Inner suburb,Detached,672000,193,6,3,1947,Good,0.9,Yes,1,1
+L01756,West island,Detached,1261000,321,7,4,1964,Needs work,2.4,No,10,0
+L01338,Outer suburb,Townhouse,552000,144,4,1,2002,Good,2.0,Yes,2,1
+L01279,Central,Condo,694000,86,1,2,1975,Good,1.0,No,12,0
+L01031,Central,Condo,453000,59,2,1,2016,Good,1.2,No,10,0
+L00040,Outer suburb,Condo,371000,73,2,1,1975,Needs work,2.4,No,3,0
+L00124,Inner suburb,Detached,775000,N/A,3,2,2018,Good,0.9,Yes,4,1
+L00400,Outer suburb,Townhouse,477000,110,2,2,2005,Renovated,3.4 km,Yes,5,1
+L00944,Inner suburb,Condo,401000,93,1,2,1994,Good,1.6,No,3,1
+L01176,Outer suburb,Detached,725000,147,3,2,2024,Renovated,3.9,Yes,2,1
+L00197,South shore,Townhouse,358000,87,3,2,1948,Needs work,1.6,Yes,8,0
+L00553,Inner suburb,Detached,611000,139,3,2,2013,Good,1.1,Yes,7,0
+L01587,Outer suburb,Townhouse,506000,123,3,2,1968,  Good  ,4.2,Yes,2,0
+L01097,Central,Condo,499000,84,2,2,2010,Good,0.3,Yes,11,0
+L01822,Inner suburb,Detached,1017000,184,4,3,1969,Good,0.7,Yes,10,0
+L00531,South shore,Detached,755000,223,6,3,1956,Good,2.2,Yes,7,1
+L01777,South shore,Detached,619000,176,3,3,1947,Good,1.2,No,2,1
+L00200,Inner suburb,Detached,858000,237,5,3,1972,Needs work,0.5,Yes,10,0
+L01804,Inner suburb,Detached,1125000,166,4,2,1966,Renovated,1.3,Yes,5,1
+L01317,Central,Condo,541000,109,4,2,2013,Good,0.6,No,15,1
+L01533,Central,Condo,317000,56,2,1,1993,Needs work,0.4,No,7,1
+L01818,South shore,Detached,878000,148,4,2,2009,Good,1.7,Yes,12,0
+L01803,Inner suburb,Townhouse,689000,161,3,3,2020,Good,1.4,Yes,7,1
+L00688,South shore,Detached,937000,248,6,4,1997,Renovated,2.1,Yes,6,1
+L00754,Outer suburb,Detached,730000,203,5,3,2022,Good,3.1,Yes,5,0
+L00780,West island,Detached,924000,263,7,4,1973,Needs work,2.8,Yes,12,1
+L00188,Inner suburb,Detached,525000,162,4,3,1952,Needs work,0.2,Yes,10,1
+L00087,Outer suburb,Townhouse,561000,136,4,3,2008,Good,2.2,Yes,2,0
+L01742,Outer suburb,Condo,409000,131,3,2,1987,Good,3.9,No,11,0
+L01245,South shore,Condo,405000,95,3,2,1999,Needs work,2.3,No,4,1
+L01957,Central,Condo,545000,90,3,2,1988,Good,0.9,No,3,0
+L01582,West island,Condo,443000,75,2,2,2012,Good,2.8,No,1,0
+L01162,South shore,Detached,528000,141,3,2,1997,Good,2.2,Yes,4,0
+L01224,Central,Detached,684000,150,4,2,1961,Needs work,0.1,Yes,4,1
+L01705,Central,Condo,524000,78,2,1,1986,Good,0.1,No,2,0
+L01229,Central,Condo,531000,67,2,1,1985,Renovated,0.1,No,2,1
+L01024,South shore,Detached,544000,115,4,2,2017,Good,1.0,Yes,1,0
+L01010,South shore,Townhouse,614000,136,4,2,1958,Good,2.9,No,2,0
+L00345,West island,Townhouse,599000,100,3,2,1991,Renovated,2.7,Yes,11,0
+L00278,Outer suburb,Condo,308000,55,2,1,2001,Renovated,3.1,Yes,12,1
+L00457,West island,Condo,537000,76,2,2,1993,Good,2.1,Yes,12,0
+L00071,South shore,Detached,950000,243,5,3,1999,Good,2.5,No,10,0
+L00748,Central,Condo,723000,89,2,2,2023,Good,1.2,Yes,6,0
+L01758,Outer suburb,Townhouse,366000,94,4,1,1997,Good,2.5,Yes,11,1
+L00439,South shore,Detached,686000,169,5,2,1993,Renovated,1.7,Yes,10,0
+L01409,Central,Condo,440000,66,1,1,1977,Good,0.3,Yes,6,1
+L01614,Inner suburb,Detached,933000,167,4,3,1968,Renovated,1.8,Yes,5,1
+L01861,West island,Townhouse,582000,108,2,2,1988,Renovated,1.5,No,7,1
+L01122,Outer suburb,Townhouse,685000,165,4,3,1977,Good,3.5,No,2,0
+L01675,West island,Detached,999000,233,4,3,1965,Good,1.4,Yes,7,1
+L01773,Inner suburb,Condo,300000,53,2,1,2011,Good,1.7,No,8,1
+L00790,Central,Townhouse,716000,174,4,3,2005,Renovated,1.8,No,7,1
+L00883,Inner suburb,Townhouse,393000,92,2,2,1976,Good,1.9,Yes,1,1
+L00585,Outer suburb,Detached,564000,155,3,1,1955,Needs work,3.9,Yes,5,1
+L00967,West island,Detached,796000,167,4,3,1948,Needs work,1.7,Yes,12,0
+L01609,Outer suburb,Townhouse,386000,142,3,2,1989,Good,4.2,No,12,0
+L00681,Outer suburb,Detached,781000,176,5,2,2016,Good,2.9,No,12,0
+L00637,South shore,Detached,755000,171 m²,4,3,2020,Good,2.6,Yes,6,1
+L01402,Outer suburb,Townhouse,544000,131,4,2,1989,Good,3.3,Yes,7,0
+L01207,South shore,Townhouse,460000,126,4,2,1948,Good,2.9,Yes,7,0
+L01457,Inner suburb,Detached,902000,170,4,2,1994,Renovated,0.6,Yes,12,1
+L01259,West island,Detached,750000,185,4,3,1968,Good,2.4,Yes,12,0
+L01606,Inner suburb,Townhouse,774000,161,4,2,1975,Good,1.4,Yes,2,0
+L00503,Central,Condo,433000,39,2,1,2025,Renovated,0.1,No,4,1
+L00824,Outer suburb,Townhouse,431000,117,3,2,1995,Good,2.1,No,5,1
+L01036,South shore,Townhouse,789000,177,3,3,1988,Renovated,2.6,No,3,0
+L00593,Outer suburb,Townhouse,384000,102,unknown,2,2017,Good,1.5,Yes,2,1
+L01579,Outer suburb,Condo,445000,95,3,2,2017,Good,4.0,Yes,4,0
+L00706,Outer suburb,Condo,324000,100,3,1,1995,Needs work,2.0,No,2,0
+L00836,Outer suburb,Townhouse,284000,39,2,2,1984,Good,2.0,No,10,1
+L00610,South shore,Detached,329000,39,1,1,1989,Good,0.6,  Yes  ,10,0
+L01182,South shore,Townhouse,690000,146,3,2,1977,Renovated,3.3,Yes,6,1
+L01091,South shore,Townhouse,"CAD 549,000",114,2,2,1956,Good,0.9,Yes,3,0
+L00222,Outer suburb,Townhouse,533000,131,3,2,1962,Needs work,2.6,Yes,4,0
+L00495,Outer suburb,Detached,588000,148,4,2,2019,Good,2.8,Yes,2,1
+L01159,Inner suburb,Townhouse,754000,97,3,1,1994,Renovated,1.3,No,1,0
+L01057,West island,Townhouse,"CAD 432,000",87,1,1,2012,Needs work,1.7,Yes,11,0
+L00544,Outer suburb,Condo,337000,54,1,1,1987,Good,3.8,No,6,1
+L00485,South shore,Condo,553000,117,3,2,2025,Renovated,3.4,No,7,0
+L01334,Outer suburb,Detached,819000,217,5,3,2019,Good,2.6,Yes,5,0
+L01177,Inner suburb,Condo,610000,122,3,3,1970,Good,1.4,No,6,1
+L01629,Central,Detached,738000,184,4,3,1951,Needs work,0.6,No,10,1
+L00277,Inner suburb,Detached,815000,202,6,3,1965,Renovated,0.7,Yes,12,1
+L01136,Central,Townhouse,649000,107,4,2,1997,Good,0.7,No,9,1
+L01465,South shore,Townhouse,666000,140,4,1,2014,Good,2.0 km,Yes,4,0
+L01726,Inner suburb,Townhouse,578000,156,3,2,2016,Good,2.0,No,12,1
+L01149,Outer suburb,Townhouse,473000,136,4,1,1994,Needs work,2.2,No,11,0
+L01183,South shore,Condo,522000,118,3,2,2012,Good,N/A,No,12,0
+L00169,Central,Condo,426000,,2,1,2005,Good,1.0,Yes,3,0
+L00837,South shore,Detached,679000,160,4,2,2014,Renovated,2.6,Yes,5,1
+L01179,South shore,Detached,499000,145,4,2,2023,Good,3.6,No,7,1
+L00880,Inner suburb,Detached,681000,159,4,3,1966,Needs work,1.8,Yes,4,1
+L00864,Central,Condo,620000,87,3,1,1975,Renovated,0.2,No,9,0
+L01892,South shore,Townhouse,489000,91,2,1,1983,Good,1.1,Yes,4,1
+L01644,South shore,Detached,590000,169,4,2,1994,Good,3.9,Yes,7,1
+L01404,Central,Condo,404000,81,3,2,1985,Needs work,2.1,No,5,0
+L01135,Central,Condo,429000,94,3,2,2021,Needs work,1.2,No,12,1
+L00724,Central,Condo,538000,102,2,2,2002,Good,0.9,No,1,0
+L01928,Inner suburb,Condo,424000,108,3,1,1974,Needs work,1.8,No,7,0
+L01795,Outer suburb,Detached,475000,118,2,1,1970,Good,1.7,Yes,8,1
+L01199,Inner suburb,townhouse,868000,146,4,2,2019,Renovated,1.1,No,6,0
+L01353,Inner suburb,Detached,583000,103,2,1,1961,Good,3.1,Yes,5,1
+L01139,West island,Detached,1053000,254,5,3,1998,Good,2.5,Yes,12,0
+L00101,Inner suburb,Detached,513000,101,2,2,1979,Good,1.5,Yes,10,1
+L00788,South shore,Detached,743000,183,4,3,2003,Needs work,2.6,Yes,7,0
+L01896,Inner suburb,Condo,522000,90,2,2,2023,Good,1.4,No,11,1
+L01361,Inner suburb,Detached,818000,175,4,3,2022,Renovated,0.4,Yes,9,1
+L01498,Inner suburb,Condo,453000,104,2,2,2023,Needs work,1.9,No,5,0
+L01759,Inner suburb,Detached,743000,142,2,2,1973,Needs work,0.9,Yes,9,1
+L00386,Outer suburb,Detached,625000,210,4,3,1989,Good,1.9,Yes,7,0
+L01584,Inner suburb,Condo,456000,84,2,2,1985,Good,0.7,No,4,1
+L00930,Central,Condo,627000,83,2,1,2001,Good,0.9,No,12,0
+L01188,South shore,Detached,596000,153,unknown,2,2004,Needs work,2.3,Yes,5,1
+L01878,Central,Condo,516000,67,2,2,1977,Good,1.1,Yes,8,1
+L01238,Outer suburb,Condo,466000,97,2,1,2012,Good,1.6,No,7,0
+L01015,West island,Condo,487000,91,2,2,2012,Needs work,3.3,  No  ,4,0
+L01763,inner suburb,Condo,405000,90,3,2,1970,Good,0.4,Yes,6,1
+L01047,South shore,Townhouse,476000,112,1,2,1981,Good,2.3,No,9,1
+L01085,South shore,Townhouse,469000,126 m²,3,2,1984,Renovated,2.8,Yes,10,1
+L00738,South shore,Condo,391000,77,2,2,2011,Good,2.3,Yes,9,0
+L00487,Central,Condo,631000,79,1,1,2014,Good,0.5,No,9,0
+L00692,Central,Detached,992000,212,6,3,1997,Good,0.1,No,12,1
+L00644,Central,Condo,2510000,91,2,1,2016,Renovated,0.4,No,11,1
+L01064,Outer suburb,Condo,462000,88,2,2,1988,Renovated,2.6,Yes,6,0
+L00048,Central,Condo,386000,63,2,2,1975,Good,0.1,No,3,1
+L01496,South shore,Condo,352000,56,1,1,1971,Good,1.9,No,6,0
+L01598,Outer suburb,Detached,666000,144,3,2,1994,Good,2.0,Yes,11,0
+L01891,Outer suburb,Detached,744000,unknown,6,3,1977,Needs work,3.5,Yes,5,1
+L00640,Central,Condo,575000,83,2,2,1987,Renovated,0.1,No,4,0
+L00241,Inner suburb,Condo,482000,99,2,3,2025,Good,1.8,No,4,0
+L00454,  South shore  ,Townhouse,548000,140,3,2,2013,Renovated,1.2,Yes,2,1
+L01641,Central,Condo,862000,90,2,1,2011,Renovated,1.3,No,2,0
+L00023,West island,Detached,847000,160,4,2,1955,Renovated,2.2,Yes,3,1
+L00505,Central,Condo,547000,83,2,1,1976,Good,1.2,No,4,0
+L00990,Outer suburb,Detached,473000,165,5,2,1953,Good,2.8,Yes,6,1
+L00937,West island,Condo,525000,63,2,2,2009,Renovated,3.1,Yes,12,0
+L01143,Central,Condo,433000,100,3,2,2010,Needs work,0.1,Yes,11,1
+L00903,Central,Townhouse,693000,92,2,2,2000,Renovated,0.1,Yes,10,0
+L00528,South shore,Condo,387000,82,2,2,1995,Good,2.3,No,2,1
+L01664,South shore,Detached,894000,290,6,4,1969,Good,2.4,No,11,0
+L00887,Central,Condo,499000,73,2,2,1979,Renovated,0.1,No,12,1
+L00927,West island,Detached,892000,137,4,1,1974,Good,2.4,Yes,9,0
+L00552,Central,Condo,557000,unknown,3,2,2008,Renovated,0.5,No,7,1
+L00886,South shore,Condo,599000,123 m²,4,2,1985,Good,2.8,No,5,1
+L00116,South shore,Condo,552000,118,3,2,1991,Renovated,1.6,No,5,0
+L01875,Central,Townhouse,945000,134,4,3,1952,Renovated,0.3,No,3,0
+L01318,Outer suburb,Detached,805000,166,4,3,2010,Renovated,2.4,Yes,10,0
+L00383,Central,Condo,509000,69,,1,2005,Good,0.1,Yes,8,1
+L01174,Inner suburb,Townhouse,611000,114,2,2,1958,Good,2.2,Yes,4,0
+L01945,Inner suburb,Detached,679000,158,3,2,2000,Needs work,0.4,Yes,2,0
+L01366,South shore,Condo,501000,74,2,1,1978,Good,2.5,No,6,0
+L00965,Outer suburb,Townhouse,475000,131,3,2,1964,Good,3.7,No,8,1
+L01050,Outer suburb,Detached,606000,154,4,3,1992,Good,2.5,unknown,4,1
+L00327,South shore,Condo,445000,103,3,2,1992,Renovated,1.8,No,6,1
+L00749,Outer suburb,Townhouse,479000,111,2,3,2099,Needs work,1.3,Yes,2,1
+L01327,Inner suburb,Condo,544000,79,2,1,2006,Good,1.3,Yes,12,0
+L00255,South shore,Condo,388000,93,3,1,1994,Good,2.1,Yes,2,1
+L01420,West island,Detached,809000,141,4,2,1970,Needs work,3.3,Yes,12,0
+L01413,Outer suburb,Townhouse,419000,125,3,3,2003,Good,2.8,Yes,5,0
+L00818,Central,Condo,804000,123,3,2,2001,Good,0.7,No,6,0
+L01944,Inner suburb,Townhouse,478000,114,2,2,1968,Good,1.0,Yes,11,1
+L01631,West island,Detached,1105000,155,4,2,1989,Renovated,2.3,Yes,6,0
+L00020,Inner suburb,Townhouse,684000,142,4,2,1955,Good,1.2,Yes,5,1
+L00924,South shore,Detached,611000,106,2,3,1950,Good,2.8,Yes,5,0
+L01821,Inner suburb,Condo,429000,65,1,1,2025,Renovated,2.1,Yes,11,0
+L00889,West island,Townhouse,572000,140,3,2,1959,Needs work,3.9,Yes,8,0
+L01246,Outer suburb,Townhouse,398000,114,3,1,1956,Needs work,2.4,Yes,7,0
+L01268,Inner suburb,Detached,688000,143,4,2,1970,Renovated,1.4,Yes,8,0
+L00661,South shore,Detached,534000,166,2,3,1976,Needs work,2.5,Yes,9,1
+L01787,Outer suburb,Detached,859000,268,7,3,1993,Needs work,2.4,Yes,6,0
+L00172,Outer suburb,Detached,601000,132,3,2,1984,Good,0.8,Yes,8,0
+L01723,Inner suburb,Condo,483000,93,3,1,1973,Good,1.3,No,2,0
+L01595,Outer suburb,Detached,657000,159,4,3,1959,Good,3.3,No,10,0
+L00086,Outer suburb,Townhouse,575000,112,2,2,2015,Good,3.4,Yes,11,1
+L01639,Outer suburb,Townhouse,702000,170,4,4,2004,Good,3.2,No,8,0
+L01332,Inner suburb,Townhouse,669000,160,4,3,1996,Good,1.6,No,9,0
+L01934,West island,Detached,737000,146,4,2,1967,Good,2.7,Yes,7,0
+L01851,South shore,Condo,388000,115 m²,3,2,2000,Good,2.7,No,2,1
+L01315,Outer suburb,Detached,645000,153,4,3,1996,Good,1.4,Yes,9,0
+L01075,West island,Detached,939000,143,3,2,2019,Good,3.0,Yes,12,0
+L01569,South shore,Condo,276000,39,1,1,2021,Good,1.0,No,1,1
+L00514,Inner suburb,Townhouse,634000,161,4,3,1971,Good,0.1,No,9,0
+L01895,Inner suburb,Detached,809000,195,4,3,1977,Good,1.5,No,3,1
+L01209,South shore,Detached,"CAD 627,000",108,3,2,2003,Good,3.0,Yes,1,0
+L00536,Central,Condo,580000,115,2,2,2099,Good,0.6,No,5,1
+L00558,Central,Condo,443000,69,2,2,1974,Good,0.4,No,6,0
+L01065,West island,Townhouse,798000,161,4,2,1982,Renovated,2.6,No,12,0
+L01730,West island,Condo,497000,81,3,1,1978,Good,3.8,yes,2,0
+L00357,South shore,Townhouse,673000,146,3,3,2024,Good,2.6,Yes,12,0
+L01545,South shore,Townhouse,646000,167,4,1,2012,Good,1.8,Yes,7,1
+L00001,Inner suburb,Condo,289000,57,1,2,2017,Needs work,2.3,Yes,6,0
+L00077,South shore,Condo,296000,64,1,1,1994,Needs work,1.6,No,4,1
+L01186,West island,Detached,903000,168,4,3,2025,Good,3.6,Yes,6,0
+L00263,Inner suburb,Detached,742000,154,4,2,1976,Needs work,1.3,Yes,4,1
+L01440,South shore,Townhouse,423000,107,2,3,1975,Good,1.5,Yes,11,0
+L00013,Inner suburb,Detached,950000,170,4,3,2020,Good,2.5,No,2,0
+L00773,Inner suburb,Townhouse,471000,153,4,3,1947,Good,1.4,Yes,5,1
+L01662,South shore,Detached,574000,138,3,2,1947,Good,2.7,Yes,1,0
+L00323,Inner suburb,Detached,839000,173,4,2,1982,Needs work,1.3,No,1,0
+L00508,Central,Detached,681000,180,5,2,1964,Good,1.0,Yes,5,1
+L01827,Inner suburb,Townhouse,619000,107,3,2,2017,Good,0.1,No,8,0
+L00655,INNER SUBURB,Townhouse,806000,157,5,2,1998,Renovated,2.3,No,2,1
+L00259,South shore,Townhouse,610000,127,3,2,1963,Good,3.7,Yes,2,0
+L00607,South shore,Condo,242000,61,2,1,1993,Good,1.0,No,10,1
+L00452,Outer suburb,Detached,699000,158,2,3,2020,Good,1.9,Yes,1,1
+L00042,Inner suburb,Townhouse,603000,112,4,1,1953,Renovated,0.8,No,5,1
+L00586,Inner suburb,Condo,368000,56,1,1,1974,Good,1.0,No,11,0
+L00324,Central,Condo,785000,123,N/A,3,2005,Renovated,0.9,No,2,0
+L00565,South shore,Townhouse,787000,171,4,2,2010,Good,1.7,No,8,0
+L01271,South shore,Condo,378000,78,2,2,2019,Good,2.8,No,4,0
+L01829,South shore,Townhouse,570000,139,3,2,1985,Good,2.2,Yes,12,0
+L01481,West island,Detached,983000,231,5,3,1945,Good,1.8,Yes,11,0
+L01731,Inner suburb,Detached,977000,224,6,4,1949,Good,1.2,,12,1
+L00028,South shore,Detached,724000,215,5,4,1982,Good,1.9,Yes,5,0
+L01605,Outer suburb,Detached,613000,168,4,1,1950,Good,2.2,No,11,0
+L01693,South shore,Condo,379000,76,1,1,2011,Needs work,0.5,No,11,0
+L01897,Inner suburb,Detached,747000,111,3,2,2008,Good,0.1,Yes,8,1
+L00389,West island,Detached,775000,194,5,4,1976,Good,3.9,Yes,10,1
+L00798,Outer suburb,Condo,261000,57,1,2,2019,Good,3.4,No,5,1
+L00387,Outer suburb,Townhouse,521000,95,3,1,1981,Good,2.4,Yes,9,0
+L00907,West island,Detached,695000,151,3,3,1964,Needs work,2.3,Yes,2,1
+L01953,Inner suburb,Detached,748000,156,5,1,1995,Renovated,2.1,Yes,9,1
+L01079,Central,Condo,517000,57,1,1,1994,Good,0.1,No,10,0
+L00334,West island,Detached,590000,121,3,2,1948,Renovated,1.8,Yes,12,1
+L00274,Inner suburb,Condo,317000,72,2,2,1985,Good,1.8,No,8,1
+L00841,Inner suburb,Condo,517000,67,2,1,2015,Good,1.6,No,10,0
+L00667,Inner suburb,Townhouse,698000,99,2,2,1991,Good,1.4,Yes,7,1
+L00129,West island,Townhouse,759000,137,4,2,1961,Renovated,1.9,Yes,5,0
+L01537,Inner suburb,Condo,461000,94,2,2,2015,Good,1.8,No,1,1
+L00416,South shore,Townhouse,430000,89,2,2,1959,Good,1.6,Yes,12,0
+L00950,West island,Condo,458000,92,2,2,2018,Good,1.9,No,10,1
+L00060,Inner suburb,Condo,371000,71,2,2,1976,Good,1.9,No,10,0
+L00550,Inner suburb,Detached,870000,141,4,2,2015,Renovated,0.4,Yes,11,0
+L00525,central,Condo,545000,91,2,2,2004,Good,0.1,Yes,4,1
+L01834,Outer suburb,Detached,794000,246,6,4,2007,Good,3.5,Yes,9,1
+L00256,Central,Condo,777000,100,3,2,2004,Renovated,0.1,No,10,1
+L01789,Outer suburb,Detached,829000,231,5,3,1987,Good,3.2,No,2,0
+L01884,Outer suburb,Detached,628000,197,4,3,2010,Good,2.7,Yes,12,1
+L01410,Central,Condo,,54,2,1,1988,Needs work,0.4,Yes,10,0
+L01719,South shore,Detached,597000,156,3,2,1970,Good,1.6,Yes,9,1
+L01709,Inner suburb,Townhouse,559000,94,2,2,1999,Good,2.1,Yes,3,1
+L00953,Inner suburb,Detached,693000,143,4,3,1962,Good,1.4,Yes,9,0
+L01800,Inner suburb,Condo,418000,108,2,3,1980,Good,1.0,NO,7,1
+L00751,South shore,Detached,586000,176,4,3,2006,Needs work,1.3,No,3,0
+L00645,Central,Condo,645000,86,2,1,2020,Renovated,0.1,Yes,10,1
+L00989,Inner suburb,Townhouse,445000,110,2,1,1965,Good,1.4,Yes,3,1
+L01131,Inner suburb,Detached,781000,158,4,3,1966,Needs work,1.7,Yes,4,1
+L01471,South shore,Detached,759000,224,4,3,1958,Good,1.7,Yes,5,1
+L00303,Outer suburb,Townhouse,582000,146,4,2,1992,Good,2.8,No,1,0
+L01040,Central,Condo,612000,93,2,2,1995,Good,1.7,NO,12,0
+L00038,Central,Detached,968000,169,5,3,1952,N/A,0.1,Yes,5,1
+L01231,Outer suburb,Condo,423000,130 m²,2,3,1987,Good,2.5,No,3,1
+L01847,Outer suburb,Detached,886000,165,4,2,2025,Renovated,3.2,Yes,7,0
+L00341,Central,Condo,627000,75,2,1,2008,Renovated,1.1,No,2,0
+L00656,South shore,Condo,320000,70,2,2,1987,Renovated,1.8,Yes,1,0
+L01141,Central,Condo,358000,66,2,1,1973,Needs work,0.1,No,2,1
+L00958,Central,Condo,323000,39,1,1,2003,Good,0.8,Yes,11,0
+L01806,Central,Condo,478000,67,2,1,1994,Good,0.8,No,8,1
+L00296,Central,Condo,546000,87,2,2,2019,Good,0.2,Yes,1,1
+L01447,Central,Condo,521000,98,2,1,2013,Good,0.9,No,10,1
+L01923,Inner suburb,Townhouse,598000,127,3,2,1969,Renovated,0.7,Yes,10,1
+L00367,Central,Condo,490000,88,2,1,2002,Good,0.4,No,12,0
+L00211,Outer suburb,Condo,414000,104,2,1,1975,Needs work,4.1,No,9,0
+L01243,Central,Condo,686000,108,3,2,2014,Needs work,0.1,No,9,0
+L01102,South shore,Condo,403000,93,3,2,1990,Needs work,2.8,No,7,0
+L01030,Central,Townhouse,644000,93,2,1,2008,Good,1.0,Yes,7,0
+L01872,Outer suburb,Detached,805000,205,6,3,2007,Good,1.4,Yes,5,0
+L01147,West island,Condo,370000,83,2,2,1980,Needs work,3.7,No,7,1
+L00570,South shore,Condo,558000,98,2,3,1995,Renovated,2.2,No,11,0
+L01648,Outer suburb,Condo,336000,73,2,2,2019,Renovated,4.4,No,4,1
+L00682,Central,Detached,1096000,205,5,4,1958,Good,0.1,Yes,2,0
+L01103,Central,Condo,361000,unknown,2,1,2003,Needs work,0.2,No,9,1
+L01566,Outer suburb,Detached,625000,154,3,2,2015,Good,unknown,No,9,0
+L00325,West island,Detached,576000,168,4,3,1960,Needs work,2.0,No,7,0
+L01248,Inner suburb,Condo,318000,66 m²,2,2,1981,Good,1.4,No,6,1
+L01173,Inner suburb,Detached,612000,126,3,2,1963,Good,2.1,No,12,0
+L00639,Outer suburb,Detached,661000,144,3,2,1972,Good,2.5,Yes,1,0
+L01610,Inner suburb,Detached,583000,109,2,2,1979,Good,0.5,Yes,12,1
+L01744,Inner suburb,Condo,360000,70,1,1,2001,Good,1.1,Yes,5,1
+L00139,Inner suburb,Detached,632000,179,4,3,1947,Good,1.9,Yes,12,1
+L00998,Inner suburb,Townhouse,506000,120,3,2,2023,Good,1.3,Yes,2,1
+L01527,West island,Townhouse,575000,101,3,2,1963,Good,3.0,No,10,0
+L01715,Central,Condo,785000,115,3,1,2015,Good,1.1,No,4,0
+L01292,South shore,Detached,767000,185,4,3,1993,Needs work,2.0,Yes,12,0
+L01873,Inner suburb,Townhouse,602000,152 m²,4,1,2000,Good,0.9,Yes,8,1
+L01914,Outer suburb,Detached,736000,199,6,2,1945,Renovated,1.8,Yes,9,1
+L00960,West island,Detached,738000,178,5,2,1962,Good,1.7,Yes,5,1
+L00213,South shore,Detached,560000,120,2,2,1997,Good,1.8,Yes,9,0
+L00729,Central,Condo,447000,83,2,1,1971,Needs work,0.1,Yes,1,0
+L00151,Central,Detached,1042000,229,6,4,1984,Good,0.1,N/A,1,0
+L00425,West island,Detached,unknown,227,5,3,1974,Needs work,2.1,No,11,0
+L01214,Central,Condo,"CAD 641,000",82,3,1,1971,Renovated,2.9,No,9,0
+L00786,West island,Condo,534000,109,4,2,2002,Needs work,1.8,Yes,8,0
+L01001,South shore,Townhouse,493000,135,3,2,1985,Good,1.9,Yes,3,0
+L01380,West island,Detached,1077000,190,5,2,2001,Good,4.4,No,1,1
+L01336,West island,Detached,739000,100,2,2,1998,Good,2.8,No,5,0
+L01169,South shore,Detached,412000,100,3,2,1983,Good,1.6,Yes,3,1
+L01299,Inner suburb,Condo,402000,74,1,2,1976,Good,1.5,No,6,0
+L01833,Outer suburb,Condo,332000,81,1,2,1987,Renovated,4.2,Yes,2,1
+L01640,Central,Townhouse,919000,139,3,3,1961,Renovated,1.3,Yes,1,0
+L00440,Inner suburb,Townhouse,618000,118,3,2,1985,Renovated,1.7,Yes,9,1
+L00884,West island,Detached,702000,99,2,2,2012,Good,1.9,Yes,2,0
+L00279,Inner suburb,Townhouse,565000,135,2,3,1947,Renovated,1.6,No,6,1
+L00068,Central,Condo,535000,106,3,2,2008,Needs work,1.3,Yes,8,0
+L01042,Central,Condo,339000,61 m²,1,1,1998,Needs work,1.2,Yes,11,1
+L00047,Central,Condo,642000,93,3,2,2005,Renovated,1.0,No,8,1
+L00493,Outer suburb,Detached,607000,217,4,4,1952,Good,2.1,Yes,3,1
+L01643,Inner suburb,Detached,601000,147,3,2,1956,Good,1.7,Yes,12,1
+L01438,South shore,Townhouse,529000,110,3,2,2003,Good,2.0,Yes,7,0
+L01348,Central,Condo,467000,83,3,1,1986,Needs work,1.7,No,8,0
+L01573,Inner suburb,Townhouse,487000,139,3,2,1963,Good,0.3,Yes,8,1
+L00851,Inner suburb,Condo,550000,118,2,2,1992,Good,0.7,No,12,1
+L00663,South shore,Condo,445000,96,2,1,1971,Needs work,2.7,  No  ,11,0
+L01620,Inner suburb,Townhouse,724000,133,3,2,2008,Renovated,2.3,Yes,7,1
+L01775,Inner suburb,Condo,498000,51,1,1,2006,Renovated,1.5,Yes,8,0
+L00174,South shore,Townhouse,642000,148,4,2,2018,Good,2.8,Yes,6,0
+L00181,Central,Condo,513000,60,2,2,2005,Renovated,1.2,No,5,1
+L01830,West island,Detached,775000,144,3,3,2021,Renovated,2.2,No,12,0
+L00916,Central,Townhouse,733000,152,3,2,2011,Needs work,0.1,Yes,5,0
+L00890,Outer suburb,Detached,539000,179,4,4,1971,Needs work,2.3,Yes,2,1
+L01802,South shore,Townhouse,401000,118,3,3,1949,Good,2.0,Yes,8,0
+L00437,Inner suburb,Detached,724000,172,4,2,2099,Good,1.0,Yes,12,1
+L01831,Outer suburb,detached,783000,204,5,3,2017,Good,4.0,Yes,3,0
+L01725,South shore,Condo,265000,67,2,1,1993,Good,3.1,No,2,1
+L00293,West island,Detached,849000,223,4,3,1997,Needs work,23.2,Yes,1,1
+L00085,South shore,Townhouse,567000,146,4,2,1984,Good,2.1,Yes,1,0
+L01152,Outer suburb,Detached,823000,217,5,4,1973,Good,2.8,Yes,11,1
+L01437,Central,Condo,410000,81,3,2,1972,Needs work,0.7,Yes,12,0
+L00290,Inner suburb,Detached,962000,209,6,2,1979,Needs work,2.1,Yes,2,0
+L01113,Central,Detached,1036000,190,5,3,1982,Good,0.9,Yes,7,1
+L01216,Outer suburb,Townhouse,586000,161,4,3,1979,Good,4.3,No,10,0
+L00862,Inner suburb,Detached,1037000,225,7,2,2000,Good,1.2,Yes,8,0
+L01111,South shore,Detached,685000,158,4,2,2008,Good,2.4,Yes,3,1
+L00618,South shore,Detached,692000,214,5,3,1991,Good,1.5,Yes,5,1
+L00236,Central,Condo,439000,60,2,1,2000,Good,0.9,No,8,0
+L00142,Central,Condo,464000,61,2,1,2005,Good,0.5,No,2,1
+L00516,central,Detached,909000,203,4,3,1950,Good,0.3,Yes,4,1
+L01619,West island,Townhouse,784000,105,2,2,1985,Renovated,2.3,No,11,0
+L00791,Inner suburb,Detached,730000,181,4,3,1992,Good,0.5,Yes,9,0
+L00509,Central,Condo,686000,112,3,2,unknown,Good,0.1,Yes,11,0
+L00803,Outer suburb,Detached,495000,155,5,3,2010,Good,3.0,Yes,7,0
+L01699,South shore,Condo,291000,55,1,1,1974,Good,2.3,YES,4,0
+L01124,Inner suburb,Detached,628000,144,3,2,1987,Good,0.8,Yes,1,1
+L00281,Inner suburb,Detached,853000,237,6,3,1969,Needs work,1.6,No,5,0
+L00875,Inner suburb,Townhouse,672000,118,3,2,1996,unknown,0.7,Yes,4,1
+L00075,Outer suburb,Townhouse,457000,122,3,2,1952,Needs work,3.0,Yes,6,0
+L00460,South shore,Detached,498000,126,4,2,1965,Good,1.9,Yes,11,0
+L01170,South shore,Townhouse,424000,81,1,2,1991,Good,1.3,Yes,1,0
+L01881,Inner suburb,Townhouse,825000,157,4,3,1979,Good,1.7,Yes,2,0
+L01460,Outer suburb,Townhouse,428000,94,3,1,1957,Good,2.9,Yes,11,0
+L00954,Inner suburb,Condo,464000,99,3,3,2022,Good,0.3,No,3,1
+L01657,West island,Detached,982000,161,5,2,1995,Renovated,3.3,Yes,4,1
+L01755,Inner suburb,Townhouse,627000,127,4,0,2012,Renovated,2.1,Yes,4,0
+L00787,South shore,Townhouse,441000,100,3,2,2000,Renovated,1.6,No,2,0
+L01600,West island,Detached,N/A,208,6,3,1994,Renovated,2.5,Yes,7,0
+L01472,West island,Detached,890000,181,3,2,1979,Renovated,1.6,Yes,12,0
+L01172,Inner suburb,Detached,1070000,246,5,3,2000,Renovated,0.8,Yes,4,1
+L01215,Central,Condo,686000,80,1,3,1976,Renovated,0.1,Yes,2,0
+L01864,Outer suburb,Detached,595000,133,4,2,2016,Good,4.7,Yes,9,0
+L01012,Inner suburb,Townhouse,532000,106,2,2,1950,Good,1.9,Yes,6,0
+L01463,South shore,Detached,790000,204,6,3,2021,Good,1.5,Yes,5,0
+L00797,West island,Condo,413000,48,1,1,1993,Good,3.0,No,7,0
+L00629,Outer suburb,Townhouse,586000,117,2,2,1968,Renovated,3.0,Yes,7,0
+L01857,Outer suburb,Condo,404000,90,2,2,1997,Needs work,1.5,No,12,0
+L00943,Outer suburb,Detached,653000,178,4,3,1985,Good,3.5,Yes,9,1
+L01167,West island,Detached,3925000,140,4,2,1998,Renovated,2.8,Yes,2,1
+L00401,West island,Detached,933000,203,5,3,2010,Renovated,2.5,NO,7,1
+L00983,South shore,Townhouse,623000,138,3,2,1988,Good,1.8,Yes,10,0
+L01412,Outer suburb,Townhouse,615000,138,3,2,1954,Good,3.3,Yes,12,0
+L00590,Central,Condo,450000,64 m²,1,1,1989,Good,0.8,No,2,1
+L00551,Central,Detached,881000,155,4,2,2009,Renovated,1.0,No,11,0
+L00231,Outer suburb,Detached,498000,127 m²,3,3,1945,Needs work,2.4,Yes,11,0
+L00854,Inner suburb,Townhouse,387000,72,2,1,1961,Good,1.6,Yes,11,0
+L00202,South shore,Condo,294000,52,2,1,1981,Renovated,2.3,Yes,10,1
+L01239,South shore,Detached,710000,184,4,2,1969,Good,1.9,Yes,11,0
+L01028,West island,Condo,488000,68,1,1,1992,Good,1.9,No,11,0
+L00776,  Outer suburb  ,Detached,833000,231,6,3,1968,Good,1.6,Yes,3,1
+L01096,Outer suburb,Detached,495000,142,3,2,1946,Needs work,3.2,Yes,3,0
+L01753,Outer suburb,Detached,709000,208,5,3,1945,Good,1.7,Yes,5,0
+L00044,South shore,Detached,584000,159,4,2,2011,Renovated,1.4,Yes,7,1
+L01492,Outer suburb,Detached,727000,204,4,2,1984,Good,1.6,Yes,8,0
+L00187,West island,Townhouse,692000,131,4,2,2003,Good,2.3,No,3,1
+L00856,Central,Detached,688000,134,3,2,1948,Good,0.1,Yes,12,0
+L00835,Central,Townhouse,735000,160,3,2,2018,Good,0.1,No,7,1
+L01694,West island,Detached,911000,217,5,4,1970,Good,3.7,Yes,3,0
+L01480,West island,Detached,790000,193,4,3,2002,Good,3.3,Yes,1,1
+L01852,Inner suburb,Detached,945000,177,4,3,1950,Renovated,1.3,Yes,6,0
+L01645,Inner suburb,Townhouse,694000,94,2,2,1992,Good,0.9,No,3,0
+L00834,West island,Detached,1008000,205,5,3,1989,,2.4,Yes,5,0
+L01869,Outer suburb,Detached,631000,165,4,2,1972,Renovated,3.3,Yes,4,0
+L00445,Central,Detached,1073000,171,4,2,1959,Good,0.1,Yes,4,1
+L01277,Central,Condo,384000,57,1,1,1971,Good,0.6,No,3,0
+L00220,Outer suburb,Townhouse,505000,160,4,3,1963,Good,3.2,Yes,1,1
+L00010,Inner suburb,Townhouse,506000,103,3,1,1962,Renovated,0.6,No,12,1
+L00752,South shore,Detached,703000,173,5,3,1984,Good,1.3,Yes,15,0
+L01539,West island,Detached,848000,202,4,3,1977,Renovated,2.2,Yes,11,1
+L00433,Central,Condo,642000,84,2,2,1997,Good,1.1,No,9,1
+L01449,West island,Detached,462000,157,5,3,1961,Needs work,1.2,Yes,1,1
+L00126,South shore,detached,1037000,299,6,4,1962,Good,1.4,Yes,4,0
+L00322,Inner suburb,Condo,329000,61,2,1,2004,Good,1.4,No,6,1
+L01265,South shore,Condo,323000,58,1,1,1991,Good,1.2,No,9,0
+L01280,Central,Condo,679000,84,3,1,1993,Renovated,0.1,No,2,0
+L00409,Central,Detached,921000,167,4,3,2013,Good,0.1,Yes,9,1
+L01236,Central,Condo,667000,76,2,1,2001,Good,1.7,No,3,0
+L01316,Outer suburb,Detached,655000,179,4,2,2010,Renovated,3.1,Yes,2,1
+L01146,Outer suburb,Condo,385000,77,2,1,2013,Renovated,2.5,Yes,8,0
+L00891,Outer suburb,Townhouse,414000,97,2,3,1990,Good,2.9,No,2,1
+L00330,Outer suburb,Detached,548000,120,3,2,1983,Good,1.7,No,2,0
+L00390,South shore,Townhouse,607000,122,4,2,2003,Renovated,1.5,No,1,0
+L01714,Inner suburb,Condo,543000,87,1,1,1993,Renovated,2.2,Yes,4,0
+L00957,Inner suburb,Townhouse,677000,165,3,3,1995,Good,1.5,No,10,1
+L01766,Outer suburb,Detached,542000,175,4,2,2001,Good,1.9,No,4,0
+L01942,Central,Townhouse,808000,109,2,1,2015,Good,0.4,No,5,0
+L00300,South shore,Condo,411000,80,2,1,2013,Good,1.4,No,10,0
+L01920,Inner suburb,Townhouse,637000,138,4,2,1984,Good,1.2,Yes,12,0
+L00419,West island,Detached,812000,174,5,2,1989,Renovated,2.3,Yes,6,1
+L00082,Central,  Condo  ,517000,68,1,1,2025,Renovated,0.9,No,3,1
+L00078,Central,Condo,447000,71,2,2,2002,Needs work,1.8,No,10,0
+L00373,South shore,Townhouse,520000,176,4,3,1977,Needs work,2.2,Yes,10,0
+L01836,South shore,Detached,781000,164,5,2,1975,Good,2.1,No,11,0
+L01565,Central,Condo,"CAD 341,000",46,1,2,2002,Good,0.1,Yes,3,1
+L01765,Inner suburb,Detached,598000,145,2,2,1948,Good,0.1,Yes,8,0
+L00768,Central,Condo,604000,103,2,2,1992,Good,0.1,Yes,10,1
+L01051,South shore,Detached,590000,125,2,1,2004,Good,1.3,Yes,2,0
+L01665,West island,Detached,574000,161,4,2,1954,Needs work,3.2,Yes,2,1
+L00329,Inner suburb,Detached,582000,,3,1,1953,Good,2.5,Yes,5,0
+L00074,West island,Detached,808000,160,4,3,1947,Good,3.3,Yes,4,1
+L01770,Outer suburb,Detached,819000,204,6,3,2022,Needs work,3.1,Yes,7,0
+L01655,Inner suburb,Detached,896000,204,4,3,1971,,2.5,Yes,1,0
+L01077,Outer suburb,Townhouse,707000,165,4,2,2019,Renovated,4.1,No,6,0
+L00227,Inner suburb,Townhouse,"CAD 452,000",115,2,1,1973,Good,1.1,No,10,1
+L00609,South shore,Detached,502000,137,3,2,1964,Good,0.9,Yes,8,1
+L01860,Central,Condo,651000,118,2,1,1972,Good,1.0,No,8,0
+L01022,Inner suburb,Condo,383000,77,2,1,1996,Good,2.5,no,9,0
+L00707,Inner suburb,Detached,563000,115,2,2,1968,Good,0.9,Yes,2,0
+L00733,Central,Condo,505000,81,2,2,2017,Good,1.8,No,7,0
+L00036,West island,Condo,358000,84,2,2,1978,Needs work,2.7,No,1,1
+L00708,Outer suburb,Detached,756000,205,5,3,2016,Good,4.4,No,10,0
+L00262,Inner suburb,Condo,491000,89,2,1,2020,Good,2.2,No,3,1
+L01400,Central,Condo,433000,91,2,1,1995,Needs work,0.3,Yes,1,1
+L00350,South shore,Townhouse,661000,160,4,2,1992,Good,0.9,No,7,0
+L01936,Outer suburb,Condo,374000,87,2,1,1991,Good,3.6,Yes,6,0
+L00721,Central,Detached,1223000,214,4,4,2014,Renovated,0.5,Yes,1,1
+L01037,Inner suburb,Townhouse,640000,128,4,1,1959,Good,1.6,Yes,5,1
+L00764,Outer suburb,Detached,498000,131,4,2,1947,Needs work,2.8,Yes,4,0
+L00267,Central,Condo,494000,61,2,2,2019,Good,0.1,No,9,0
+L01256,Central,Condo,624000,77,2,1,2016,Renovated,0.4,Yes,3,0
+L01798,West island,Condo,0,70,2,1,1988,Needs work,2.7,No,2,1
+L01673,Central,Condo,435000,69 m²,1,2,1974,Good,0.1,No,1,1
+L01615,Central,Condo,383000,40,1,1,2011,Good,0.9,No,2,0
+L01919,Outer suburb,Detached,587000,163,4,2,1950,Good,2.3,Yes,1,0
+L01842,South shore,Condo,494000,117,2,2,2008,Good,2.4,No,10,0
+L00273,Outer suburb,Condo,366000,89,1,1,2006,Good,1.9,No,8,0
+L00381,Inner suburb,Townhouse,718000,137,3,2,2020,Needs work,2.3,Yes,11,0
+L01190,South shore,Detached,670000,176,4,3,1951,Good,2.8,No,12,0
+L01059,South shore,Townhouse,478000,115,2,3,1958,Good,2.0,No,12,0
+L00540,Outer suburb,  Detached  ,799000,193,5,2,1970,Good,2.0,Yes,8,0
+L01786,South shore,Condo,466000,97,2,2,2003,Renovated,1.7,Yes,9,0
+L01043,Inner suburb,Detached,873000,170 m²,3,3,2003,Good,2.3,Yes,6,1
+L00589,South shore,Detached,712000,188,4,3,1992,Good,1.9,Yes,6,1
+L00432,West island,Detached,778000,175,4,2,2021,Needs work,1.7,Yes,3,1
+L00988,Inner suburb,Detached,676000,144,2,2,2005,Good,1.3,Yes,2,0
+L01529,Inner suburb,Townhouse,562000,89,1,1,2025,Good,1.6,No,5,1
+L01349,South shore,Townhouse,438000,127,3,2,2099,Needs work,1.8,Yes,3,1
+L01689,West island,Townhouse,747000,133,3,2,1991,Good,1.7,No,2,0
+L00630,South shore,Detached,615000,145,unknown,2,1966,Good,2.7,Yes,11,0
+L01422,Central,Condo,526000,104,2,1,2011,Good,0.5,No,11,0
+L01904,Outer suburb,Condo,302000,55,1,1,2014,Renovated,2.5,No,11,1
+L00014,inner suburb,Detached,743000,185,4,3,1968,Good,1.3,Yes,8,0
+L00375,Outer suburb,Detached,881000,264,6,4,unknown,Good,3.5,Yes,1,0
+L01843,West island,Detached,1013000,233,6,3,1962,Renovated,1.7,Yes,12,0
+L01250,West island,Detached,891000,222,6,3,1976,Good,2.5,Yes,3,1
+L00225,West island,Detached,921000,233,6,3,1974,Needs work,2.6,Yes,7,0
+L00354,Outer suburb,Townhouse,535000,124,3,2,1982,Good,3.2,No,10,0
+L00569,West island,Detached,857000,146,3,3,2021,Good,2.4,No,11,0
+L00118,Central,Townhouse,1187000,147,3,2,2013,Good,0.3,Yes,9,0
+L00092,South shore,Detached,533000,120,3,2,1978,Good,2.4 km,Yes,2,1
+L00288,West island,Detached,810000,159,4,2,2024,Good,3.1,Yes,8,0
+L00732,South shore,Detached,436000,134,3,1,1956,Good,2.2,Yes,11,1
+L00554,Outer suburb,Detached,718000,182,5,3,2016,Good,4.1,Yes,3,0
+L00233,Inner suburb,Townhouse,743000,181,4,3,1967,Renovated,0.3,N/A,4,1
+L00807,Central,Detached,981000,132,2,2,1961,Renovated,0.3,Yes,3,0
+L01324,South shore,Condo,327000,68,1,1,1984,Good,3.1,No,3,0
+L00899,West island,Detached,748000,141,4,2,2001,Good,3.5,Yes,9,0
+L00547,South shore,Condo,369000,61,1,1,2004,Good,2.0,No,11,1
+L00541,Outer suburb,Detached,719000,202,6,3,2019,Good,,Yes,10,0
+L01774,South shore,Townhouse,560000,156,4,3,1955,Good,1.4,Yes,8,0
+L00986,West island,Detached,940000,209,5,3,1993,Renovated,3.6,Yes,10,1
+L00229,South shore,Detached,747000,208,4,3,1990,Good,1.4,Yes,12,0
+L00828,Outer suburb,Condo,482000,99,1,2,1984,Renovated,1.8,Yes,1,0
+L01557,Inner suburb,Townhouse,645000,113,2,1,1948,Good,0.1,Yes,7,0
+L00612,Inner suburb,Detached,708000,138,3,3,1987,Good,1.6,Yes,1,1
+L00876,South shore,Condo,424000,92,2,2,1987,Good,2.3,Yes,12,0
+L01540,Central,Condo,550000,106,2,2,2009,Good,0.6,No,1,1
+L00915,South shore,Detached,870000,223,6,4,1999,Needs work,2.5,No,1,0
+L01375,Outer suburb,Detached,855000,208,6,3,N/A,Good,3.2,No,10,1
+L00730,Inner suburb,Condo,502000,78,3,1,2009,Good,1.9,Yes,1,0
+L00344,Central,Detached,669000,153,4,2,2014,Needs work,0.1,Yes,2,1
+L01034,Inner suburb,Condo,530000,81,3,2,2019,Renovated,1.1,Yes,12,1
+L00583,Inner suburb,Condo,374000,39,1,1,,Good,0.1,No,7,0
+L00186,South shore,Townhouse,551000,142,4,2,1971,Good,2.1 km,Yes,10,0
+L00831,Outer suburb,Condo,unknown,106,4,2,1993,Good,3.8,No,7,1
+L00238,Outer suburb,Detached,815000,226,5,3,1994,Renovated,2.7,Yes,1,1
+L01445,Central,Townhouse,677000,114,2,2,2001,Renovated,0.4,Yes,2,1
+L01046,West island,Detached,720000,154,3,2,2018,Good,3.0,Yes,11,0
+L00434,Central,Condo,798000,80,2,1,1984,Renovated,1.5,Yes,1,0
+L01095,Central,Condo,602000,81,2,1,1997,Good,1.7,No,11,0
+L01667,South shore,Townhouse,737000,163,4,3,2015,Good,1.7,No,2,1
+L01119,Outer suburb,Townhouse,322000,68,2,2,1956,Needs work,2.1,Yes,1,0
+L01546,Outer suburb,Townhouse,574000,160,4,3,2004,Good,1.9,Yes,3,1
+L00217,Outer suburb,Detached,617000,163,4,3,1959,Good,2.5,No,7,0
+L00056,South shore,Townhouse,445000,102,2,2,2008,Good,0.8,No,12,0
+L00801,West island,Detached,"CAD 594,000",125,3,3,1973,Needs work,2.8,Yes,10,0
+L01234,Central,Condo,584000,84,2,1,1993,Renovated,0.9,Yes,12,0
+L00335,South shore,Detached,483000,unknown,2,2,1949,Needs work,1.7,Yes,3,0
+L01711,South shore,Detached,545000,173,4,3,1963,Good,1.6,Yes,3,1
+L01816,South shore,Townhouse,527000,110,3,2,1947,Renovated,2.2,Yes,10,0
+L00870,Outer suburb,Condo,291000,78,2,1,1991,Needs work,2.0,No,6,1
+L01094,Outer suburb,Townhouse,438000,106,2,1,1954,Good,4.3,Yes,6,0
+L00466,Central,Condo,490000,78,2,2,1992,Good,0.5,Yes,5,1
+L00691,Inner suburb,Townhouse,619000,123,2,3,2005,Good,0.1,Yes,4,1
+L00972,Central,Condo,619000,87,2,1,1975,Good,0.1,No,10,0
+L00025,Central,Condo,512000,58,2,1,1981,Good,0.1,No,6,1
+L01951,South shore,Detached,397000,92,2,2,1953,Needs work,0.8,Yes,5,0
+L01905,West island,Townhouse,4940000,197,5,3,1993,Needs work,1.6,No,1,0
+L01081,Outer suburb,Detached,612000,183,4,3,1992,Good,2.3,Yes,4,1
+L01759,Inner suburb,Detached,743000,142,2,2,1973,Needs work,0.9,Yes,9,1
+L01772,West island,Townhouse,620000,153,N/A,3,1957,Good,3.5,No,4,1
+L00122,West island,Townhouse,610000,110,3,3,1994,Needs work,2.2,No,12,0
+L00451,South shore,Detached,686000,221,7,3,2018,Good,2.2,No,2,1
+L00345,West island,Townhouse,599000,100,3,2,1991,Renovated,2.7,Yes,11,0
+L00403,Central,Condo,421000,91,3,2,1981,Needs work,0.4,No,11,1
+L00483,Outer suburb,Detached,774000,229,5,2,1962,Good,2.0,Yes,5,0
+L01794,Outer suburb,Townhouse,568000,110,3,2,1998,Good,4.0,Yes,3,0
+L01394,  Outer suburb  ,Detached,571000,145,3,3,2018,Renovated,2.9,Yes,2,1
+L00819,Central,Condo,"CAD 582,000",85,3,2,1982,Good,1.3,No,7,0
+L01823,Outer suburb,Detached,654000,213,5,3,1988,Renovated,4.2,Yes,3,1
+L00624,Inner suburb,Condo,452000,58,2,1,1976,Good,1.3,No,7,0
+L00424,Inner suburb,Townhouse,489000,110,3,2,1990,Good,1.3,Yes,9,1
+L00510,Inner suburb,Detached,748000,159,5,2,1979,Good,1.6,Yes,8,0
+L00929,South shore,Townhouse,499000,165,4,3,1987,Needs work,0.7,No,3,1
+L01092,Outer suburb,Condo,404000,71,2,1,2014,Renovated,1.8,No,1,1
+L00627,Outer suburb,Townhouse,526000,147,4,2,2005,Needs work,2.7,No,10,0
+L01322,Outer suburb,Townhouse,524000,123,2,2,1999,Good,3.3,  Yes  ,5,1
+L00338,Inner suburb,Detached,727000,159,4,2,1974,Renovated,1.2,No,2,1
+L00026,Inner suburb,Townhouse,603000,118,3,2,1970,Good,1.6,No,7,0
+L01604,Outer suburb,Detached,860000,796,4,2,1997,Needs work,3.1,Yes,6,0
+L01597,Central,Condo,528000,114,2,3,1981,Good,0.1,Yes,9,1
+L00687,Central,Condo,554000,115,3,1,1971,Good,0.3,No,10,1
+L00652,Central,Condo,565000,71,2,1,1976,Renovated,1.2,No,4,1
+L00160,South shore,Condo,340000,95,2,2,1972,Good,0.6,Yes,5,1
+L00844,Central,Townhouse,717000,128,3,2,1973,Needs work,0.1,No,7,0
+L01793,Outer suburb,Detached,803000,201,5,3,2004,Good,2.9,Yes,7,0
+L01106,Central,Detached,936000,126,2,2,1988,Renovated,0.7,No,5,1
+L01061,Central,Condo,542000,70,2,1,1992,Good,0.1,Yes,5,1
+L00869,Outer suburb,Detached,466000,111,4,2,1979,Good,2.8,Yes,7,0
+L01446,South shore,Detached,654000,235,6,3,1963,Needs work,3.5,No,3,1
+L01003,Inner suburb,Detached,497000,84,2,1,1954,Good,2.6,Yes,6,0
+L00007,Central,Condo,563000,104,3,2,1994,Good,0.9,YES,4,0
+L00809,Outer suburb,Townhouse,438000,148,4,3,1983,Needs work,1.6,Yes,1,1
+L01720,West island,Detached,523000,101,2,2,1952,Needs work,4.2,Yes,8,0
+L00377,West island,Townhouse,530000,117,3,3,2007,Good,2.7,No,4,1
+L00289,Inner suburb,Townhouse,495000,115,2,2,1977,Good,0.6 km,Yes,3,1
+L00672,Inner suburb,Townhouse,517000,127,2,2,2020,Needs work,1.1,Yes,2,1
+L00237,South shore,Condo,467000,77,3,2,2023,Renovated,2.3,No,9,1
+L00602,South shore,Condo,324000,53,1,1,1994,Renovated,3.0,No,5,0
+L01027,West island,Condo,533000,80,2,1,1980,Needs work,2.1,No,11,0
+L01907,Central,Condo,271000,39,2,1,1976,Good,0.2,No,1,1
+L01068,South shore,Condo,356000,51,2,1,1989,RENOVATED,2.3,No,9,1
+L00346,Outer suburb,Detached,277000,39,1,1,1999,Good,2.2 km,Yes,8,1
+L01070,West island,Detached,679000,141,4,2,1975,Renovated,2.5,Yes,3,1
+L01414,Outer suburb,Townhouse,479000,134,3,3,1997,Good,1.8,Yes,1,1
+L01484,South shore,Townhouse,520000,116,3,2,1967,Good,1.8,Yes,10,0
+L00489,Outer suburb,Condo,377000,57,1,2,2008,Renovated,1.7,No,7,0
+L01021,Central,Detached,877000,123,3,2,1959,Good,1.0,Yes,1,0
+L00888,Inner suburb,Townhouse,524000,126,3,3,1951,Good,1.0,No,15,0
+L01868,Inner suburb,Detached,872000,170,4,3,2017,Good,0.9,Yes,9,1
+L00102,Central,Condo,346000,39,1,2,1989,Good,2.0,No,12,0
+L01317,Central,Condo,541000,109,4,2,2013,Good,0.6,No,15,1
+L01069,Outer suburb,Townhouse,464000,87,1,1,1973,Good,3.0,No,6,0
+L01946,Central,Condo,732000,89,2,2,2013,Renovated,0.1,No,5,0
+L00970,South shore,Townhouse,321000,106,4,2,1957,Needs work,3.3,No,10,1
+L01613,Inner suburb,Condo,561000,97,2,3,2025,Renovated,0.1,NO,2,0
+L00705,Central,Condo,379000,66,2,2,2021,Needs work,1.1,No,9,0
+L01853,Outer suburb,Detached,729000,192,5,2,1960,Good,2.4,Yes,8,0
+L01284,Inner suburb,Townhouse,583000,132,4,3,1966,Needs work,0.9,Yes,3,0
+L00430,South shore,Condo,264000,57,3,1,1978,Needs work,1.1,No,12,0
+L00955,West island,Detached,835000,166,5,2,1975,Good,2.8,Yes,10,0
+L01913,Inner suburb,Townhouse,653000,129,3,2,1980,Renovated,0.1,Yes,8,1
+L01222,West island,Detached,679000,170,3,2,1962,Good,2.6,No,11,0
+L01697,Outer suburb,Condo,,85,2,2,2023,Good,3.4,No,9,0
+L00563,Outer suburb,Townhouse,601000,167,4,3,1945,Good,3.4,Yes,7,0
+L00839,Central,Condo,2575000,94,2,2,1981,Needs work,0.1,No,2,0
+L00152,Outer suburb,Townhouse,339000,76,2,1,2019,Good,2.5,Yes,1,0
+L01932,West island,Detached,673000,130,3,2,1986,Good,3.2,Yes,2,1
+L00823,Central,Condo,538000,62,2,2,1975,Good,0.3,Yes,9,0
+L00684,Central,Townhouse,514000,106,2,2,1971,Needs work,0.1,No,9,1
+L00538,West island,Detached,1135000,207,5,4,2004,Good,1.5,No,11,0
+L01506,Outer suburb,Townhouse,535000,112,2,1,1981,Renovated,3.0,Yes,2,1
+L00881,Inner suburb,Detached,959000,205,5,3,2016,Good,0.9,Yes,11,1
+L01602,Outer suburb,Detached,653000,203,5,3,1997,Good,3.7,Yes,3,0
+L00204,Inner suburb,Condo,430000,108,3,2,2005,Good,2.0,No,9,1
+L00445,Central,Detached,1073000,171,4,2,1959,Good,0.1,Yes,4,1
+L00003,Inner suburb,Condo,468000,74,3,2,2013,Good,1.4,No,5,1
+L01054,Outer suburb,Condo,311000,45,2,1,2025,Good,3.2,No,9,0
+L01470,South shore,Detached,683000,156,3,2,2011,Good,1.9,No,2,0
+L00135,Inner suburb,Detached,574000,102,2,2,1954,Needs work,2.9,Yes,9,0
+L00984,Outer suburb,Condo,376000,95,2,2,1989,Needs work,3.5,No,7,0
+L01761,Inner suburb,Townhouse,588000,123,2,1,1978,Good,unknown,Yes,5,1
+L01771,Outer suburb,Detached,639000,198,4,3,1980,Good,1.8,Yes,12,1
+L01456,Inner suburb,Townhouse,821000,161,5,2,1987,Good,1.0,No,9,0
+L00548,Outer suburb,Townhouse,357000,107,3,2,1945,Good,3.9,No,5,0
+L01877,South shore,Condo,361000,85,1,1,2014,Needs work,2.6,Yes,9,0
+L01133,Inner suburb,Townhouse,861000,184,4,3,1998,Good,1.9,No,8,0
+L00398,Central,Townhouse,752000,115,3,2,1947,Good,0.7,No,2,0
+L01790,West island,Condo,350000,42,1,1,1987,Good,2.2,Yes,10,1
+L00397,Inner suburb,Condo,351000,99,3,2,1971,Needs work,1.9,No,8,1
+L01512,South shore,Townhouse,523000,117,4,2,1974,Good,1.7,Yes,4,0
+L00491,Inner suburb,Townhouse,758000,143,3,2,2010,Good,1.9,No,1,0
+L00422,South shore,Condo,539000,84,3,1,2013,Renovated,1.8,Yes,1,1
+L01205,West island,Detached,469000,66,2,2,1965,Good,3.9,No,9,0
+L01466,Outer suburb,Detached,439000,99,2,2,1954,Needs work,3.5,No,7,0
+L00642,South shore,Townhouse,674000,132,3,2,2012,Renovated,1.9,Yes,11,0
+L00775,South shore,Townhouse,421000,92,2,2,2099,Needs work,1.2,No,4,0
+L00218,Inner suburb,Detached,1062000,247,5,4,1946,Renovated,1.0,Yes,9,1
+L00059,Central,Condo,481000,78,3,2,1970,Good,1.3,No,5,1
+L00817,West island,Townhouse,627000,132,3,2,1987,Good,2.8,No,3,0
+L01738,Inner suburb,Detached,478000,79,1,1,1963,Renovated,1.2,Yes,5,1
+L01108,South shore,Detached,747000,201,5,3,1984,Good,3.8,No,9,0
+L01115,Central,Condo,444000,65,1,1,1973,Good,1.0,No,6,1
+L01954,Inner suburb,Detached,766000,161,4,3,1963,Good,0.4,No,10,0
+L00647,Outer suburb,Townhouse,556000,140,4,2,1966,Good,1.7,Yes,1,0
+L00914,Central,Townhouse,637000,119,2,2,1945,Needs work,0.1,Yes,1,1
+L01750,Inner suburb,Condo,634000,112,3,2,1989,Good,1.4,No,4,0
+L00258,South shore,Townhouse,623000,161,3,3,2022,Good,2.0,Yes,2,1
+L00567,Central,Condo,697000,107,3,2,2004,Renovated,1.1,No,3,1
+L00243,Outer suburb,Detached,718000,197,5,2,1984,Good,2.6,Yes,9,1
+L00370,Inner suburb,Condo,476000,96,3,3,1977,Good,1.5,No,7,0
+L01066,West island,Detached,925000,181,4,2,1978,  Good  ,4.2,Yes,8,1
+L01594,West island,Condo,411000,71,1,2,1997,Good,2.8,No,8,1
+L00363,South shore,Condo,444000,101,2,2,1990,Good,1.2,Yes,11,0
+L00076,Outer suburb,Townhouse,630000,141,4,3,2024,Good,1.9,Yes,9,0
+L01240,Inner suburb,Detached,748000,184,4,2,1987,Renovated,0.6,Yes,4,1
+L00676,Central,Townhouse,608000,111,3,2,1993,Good,0.1,No,7,1
+L00620,Central,Condo,598000,117,3,2,1986,Needs work,0.1,No,3,0
+L00128,Central,Condo,705000,116,3,2,1980,Good,1.5,Yes,5,1
+L01670,Inner suburb,Detached,723000,159,5,3,2008,Needs work,0.1,Yes,9,1
+L01309,South shore,Detached,437000,63,2,1,1997,Renovated,0.9,Yes,12,0
+L00579,West island,Townhouse,511000,85,3,1,1969,Needs work,2.5,No,9,0
+L00145,Inner suburb,Detached,919000,166,4,1,2013,Needs work,0.7 km,Yes,1,1
+L01524,Outer suburb,Townhouse,595000,unknown,4,2,1999,Needs work,2.9,Yes,3,1
+L00827,Outer suburb,CONDO,392000,110,2,3,2023,Good,4.0,Yes,3,0
+L01365,Outer suburb,Detached,628000,218,4,3,1972,Renovated,1.9,Yes,5,1
+L00045,Inner suburb,Townhouse,544000,141,2,3,1945,Needs work,0.1,No,3,0
+L01767,South shore,Condo,318000,77,2,2,1996,Good,2.6,Yes,11,1
+L01197,Central,Condo,407000,58,2,1,2019,Needs work,0.2,Yes,12,1
+L00909,Inner suburb,Condo,500000,100,2,2,2003,Good,1.5,No,11,1
+L01283,Outer suburb,Condo,530000,86,2,1,1976,Renovated,1.4,No,12,0
+L00496,Inner suburb,Townhouse,610000,141,3,2,1960,Good,0.9,No,11,0
+L00497,Inner suburb,Condo,616000,135,3,2,2011,Good,2.3,No,9,0
+L01150,South shore,Detached,788000,241,6,3,1965,Good,1.7,Yes,5,1
+L00368,West island,Detached,1083000,200,5,4,1974,Renovated,3.2,Yes,1,0
+L01266,Central,Condo,"CAD 506,000",76,2,1,1999,Good,0.1,No,6,1
+L01676,West island,Townhouse,360000,80,3,1,1952,Needs work,2.4,Yes,10,0
+L01618,Inner suburb,Condo,440000,71,1,1,2010,Good,0.2,No,4,1
+L01204,South shore,Townhouse,696000,149,3,1,1953,Renovated,3.9,Yes,6,1
+L00727,South shore,Townhouse,477000,116,3,2,1955,Good,0.5,Yes,5,1
+L00677,South shore,Condo,349000,83,2,1,1973,Good,1.5,No,4,1
+L00555,Central,Condo,323000,51 m²,1,1,2021,Needs work,0.2,No,8,0
+L01922,Outer suburb,Condo,382000,91,2,2,1977,Good,3.0,Yes,5,0
+L00511,Central,Condo,499000,97 m²,3,1,2014,Good,0.1,Yes,8,1
+L01223,Central,Condo,564000,67,3,2,2004,Good,1.3,Yes,6,0
+L01858,Inner suburb,Townhouse,514000,130,3,2,1979,Renovated,0.6,No,8,1
+L01935,Inner suburb,Detached,611000,140,3,2,2019,Renovated,2.3,Yes,10,1
+L00976,Outer suburb,  Townhouse  ,362000,89,2,2,1970,Needs work,3.8,Yes,3,0
+L00617,INNER SUBURB,Condo,320000,71,2,2,1973,Good,1.7,No,9,1
+L01497,Central,Condo,539000,66,2,2,2011,Renovated,0.1,No,9,1
+L00141,Central,Condo,804000,85,2,2,2024,Renovated,1.5,Yes,2,0
+L00584,Central,Condo,504000,-20,2,2,2021,Needs work,1.4,No,3,1
+L00372,Inner suburb,Detached,645000,183,5,2,2007,Good,1.3,unknown,10,1
+L00594,South shore,Condo,"CAD 418,000",73,2,2,2012,Good,1.5,Yes,10,0
+L00039,Outer suburb,Townhouse,429000,124,2,1,1997,Good,2.0,Yes,6,0
+L01534,Central,Condo,461000,102,3,2,1985,Needs work,0.1,No,9,0
+L00464,Central,Condo,558000,88,2,2,1980,Good,1.8,No,2,1
+L01844,Outer suburb,Townhouse,509000,140,3,2,1977,Good,1.3,Yes,5,1
+L00191,Inner suburb,Detached,853000,229,4,4,1956,Good,0.8,Yes,3,1
+L01148,West island,Detached,849000,137,5,2,1991,Good,3.5,Yes,6,0
+L01797,Outer suburb,  Townhouse  ,486000,163,3,3,1960,Renovated,3.1,No,5,1
+L00613,South shore,Detached,578000,172,5,3,1967,Good,1.4,Yes,7,1
+L00123,Central,Condo,436000,67,2,2,2013,Good,0.4,No,11,0
+L00975,Outer suburb,Detached,560000,214,5,3,1954,Good,2.4,Yes,3,1
+L00032,Central,Condo,555000,112,3,2,1976,Good,0.1,Yes,6,1
+L00591,Central,Detached,1041000,211,6,3,1967,Good,0.4,No,10,0
+L00163,Outer suburb,Townhouse,592000,131,4,3,2012,Renovated,2.4,Yes,7,0
+L00219,South shore,Condo,345000,99,3,2,2003,Good,unknown,No,5,1
+L01125,West island,Detached,879000,186,4,3,1968,Needs work,2.6,Yes,5,0
+L01941,Outer suburb,Townhouse,657000,126,3,2,2015,Renovated,2.4,Yes,9,0
+L01117,South shore,Detached,543000,159,4,3,1962,Good,1.4,Yes,5,0
+L00871,Inner suburb,Townhouse,589000,142,3,3,1985,Good,1.2,Yes,3,0
+L00898,Inner suburb,Detached,670000,124,3,2,1988,Good,1.8,Yes,12,0
+L01817,Central,Condo,688000,75,unknown,1,1986,Good,0.2,No,5,0
+L01501,South shore,Detached,723000,198,5,2,1958,Renovated,3.1,Yes,11,0
+L00649,Inner suburb,Condo,645000,105,3,2,1982,Good,1.6,No,7,0
+L01551,Outer suburb,Townhouse,499000,120,3,1,2012,Good,3.4,No,8,0
+L00099,West island,Detached,580000,124,3,2,2015,Good,2.7,Yes,2,1
+L00052,Outer suburb,Townhouse,598000,112,3,1,1995,Good,3.1,No,4,0
+L01677,Outer suburb,Townhouse,551000,120,2,2,2013,Good,1.9,No,4,0
+L00222,Outer suburb,Townhouse,533000,131,3,2,1962,Needs work,2.6,Yes,4,0
+L00767,Inner suburb,Detached,771000,173,4,2,1990,Good,2.4,Yes,4,0
+L00420,West island,Detached,870000,190,5,3,2020,Good,3.7,No,4,0
+L00904,West island,Detached,1384000,211,4,3,2008,Renovated,2.9,Yes,9,0
+L00608,South shore,Townhouse,505000,121,3,2,1967,Good,2.0,Yes,2,0
+L00964,Inner suburb,Detached,731000,185,4,3,1974,Good,1.0,Yes,8,0
+L01165,Inner suburb,Townhouse,619000,113,3,2,2005,Good,0.8,No,6,0
+L01377,Central,Townhouse,668000,125,4,2,1977,Good,1.0,Yes,10,1
+L00582,Inner suburb,Townhouse,752000,150,4,2,2000,Good,1.1,Yes,2,0
+L00449,Inner suburb,Condo,358000,52,1,1,1972,Good,1.8,No,3,1
+L00269,Central,Condo,480000,80,2,1,2007,Good,0.5,No,2,0
+L00176,West island,Condo,532000,89,2,2,1974,Good,2.0,No,3,0
+L01889,Outer suburb,Townhouse,624000,119,2,1,2001,Renovated,3.8,Yes,12,0
+L01191,Inner suburb,Condo,444000,57,1,1,1997,Renovated,0.4,Yes,4,1
+L01364,West island,Detached,870000,154,3,2,2009,Good,2.8,Yes,9,0
+L01351,Central,Townhouse,651000,112,unknown,3,1971,Renovated,1.2,Yes,5,1
+L01558,Central,Condo,430000,62,1,1,2008,Good,2.0,No,10,1
+L01768,West island,Detached,1219000,188,5,2,1980,Good,1.6,Yes,11,0
+L01576,Inner suburb,Detached,542000,148,3,3,1983,Good,0.9,Yes,5,1
+L01060,Inner suburb,Condo,550000,118,4,2,2008,Good,1.7,Yes,12,1
+L00938,West island,Detached,859000,192,4,2,1973,Needs work,3.2,Yes,8,0
+L00027,South shore,Townhouse,413000,135,3,2,1953,Needs work,1.9,Yes,9,0
+L00564,Outer suburb,Detached,452000,114,3,2,2022,Good,3.3,No,1,1
+L00885,West island,Detached,595000,100,2,1,1999,Good,2.9,Yes,2,0
+L01740,Central,Condo,397000,50,1,1,2007,Good,0.5,No,3,1
+L01617,South shore,Condo,371000,77,1,2,1985,Good,1.9,No,8,1
+L01528,South shore,Detached,772000,227,5,2,1970,Good,1.9,No,12,1
+L01298,Inner suburb,Detached,641000,472,3,1,2013,Good,1.6,Yes,11,1
+L00711,Central,Condo,516000,96,2,1,2003,Good,unknown,Yes,4,1
+L00280,Inner suburb,Townhouse,895000,154,3,2,2017,Good,2.0,No,8,0
+L01089,Central,Condo,376000,212,1,2,2013,Good,0.7,No,12,1
+L00499,Central,Townhouse,527000,121,3,2,1996,Good,1.4,No,5,1
+L01477,Inner suburb,Townhouse,598000,103,2,1,2001,Good,2.9,Yes,6,0
+L01269,South shore,Condo,388000,91,2,1,1978,Good,0.8,No,11,1
+L01383,Outer suburb,Detached,527000,129,4,3,1975,Good,3.6,Yes,10,0
+L00175,Central,Condo,463000,88,1,2,1973,Good,0.3,No,8,0
+L01585,South shore,Condo,1680000,74,2,1,2015,Good,1.8,No,11,1
+L00545,Central,Townhouse,691000,163,4,3,1970,Good,1.2,No,11,1
+L00365,Inner suburb,Detached,629000,80,2,2,1982,,1.6,Yes,4,0
+L00873,South shore,Condo,420000,74,,1,1995,Renovated,2.6,Yes,8,1
+L01900,Outer suburb,Townhouse,461000,77,N/A,1,2009,Renovated,2.8,Yes,2,0
+L01371,Inner suburb,Townhouse,583000,126,4,3,2001,Renovated,2.4,No,12,1
+L00317,Central,Condo,492000,117,2,1,2006,Needs work,1.8,No,12,1
+L01161,Inner suburb,Detached,637000,175,4,3,1946,Good,2.3,Yes,9,1
+L01252,Inner suburb,Detached,896000,213,5,3,1988,Renovated,0.1,Yes,4,1
+L00359,Inner suburb,Detached,718000,159,4,2,1966,Renovated,1.3,Yes,4,1
+L00257,West island,Detached,738000,164,4,2,1966,Good,3.2,Yes,10,0
+L01082,Central,Condo,550000,48,1,2,1987,Good,0.3,No,3,0
+L00196,Central,Condo,539000,77,2,1,2011,Good,1.2,Yes,6,0
+L01158,Central,Condo,751000,112,3,2,2007,Renovated,0.6,No,2,1
+L00879,Central,Condo,523000,65,2,1,2017,Good,1.0,Yes,6,0
+L01442,West island,Detached,785000,225,4,3,1959,Good,1.8,Yes,6,1
+L00658,Outer suburb,Detached,630000,146,4,2,2013,Good,3.2,Yes,6,1
+L00008,Central,CONDO,496000,39,2,1,1992,Renovated,0.1,No,9,1
+L00770,West island,Condo,464000,101,2,1,2025,Needs work,1.6,No,6,1
+L01929,South shore,Condo,641000,134,4,2,2005,Renovated,2.3,No,6,1
+L01320,South shore,Townhouse,449000,148,4,2,1955,Needs work,1.7,Yes,1,1
+L00396,Central,Townhouse,585000,147,4,3,1965,Needs work,1.4,No,11,1
+L00987,Inner suburb,Townhouse,542000,113,3,3,2023,Needs work,0.1,Yes,2,0
+L00825,Outer suburb,Townhouse,506000,213,5,4,1947,Good,2.5,No,1,1
+L00312,West island,Condo,656000,108,2,2,2015,Good,2.1,No,5,0
+L00966,Central,Condo,582000,91,2,2,1994,Good,1.1,No,8,0
+L00234,South shore,Detached,851000,241,6,3,2011,Good,2.5,No,8,0
+L01417,West island,Condo,514000,109,3,2,2007,Needs work,2.9,No,5,0
+L01568,Outer suburb,Detached,745000,180,5,3,1957,Good,3.2,Yes,12,0
+L00162,West island,Detached,845000,250,6,4,1954,Good,2.3,No,7,1
+L01704,South shore,Townhouse,564000,130 m²,3,3,2009,Good,0.7,No,10,1
+L01672,South shore,Detached,466000,119,3,2,1981,Good,2.1,Yes,12,1
+L01211,Central,Townhouse,590000,110,4,2,1946,Good,1.4,No,1,0
+L00982,South shore,Condo,,62,2,1,2025,Good,1.5,No,4,0
+L00808,Outer suburb,Detached,693000,215,5,3,1966,Needs work,3.7,N/A,6,0
+L01303,Central,Condo,536000,64,2,1,2001,Good,0.1,Yes,2,0
+L00286,South shore,Townhouse,428000,103,2,2,1983,Good,2.4,No,12,0
+L01696,Inner suburb,Detached,648000,162,5,3,1982,Good,3.0,Yes,9,1
+L01285,South shore,Detached,780000,220,5,3,1965,Renovated,1.9,Yes,8,1
+L01934,West island,Detached,737000,146,4,2,1967,Good,2.7,Yes,7,0
+L00782,Outer suburb,Detached,618000,159,4,2,2024,  Good  ,1.7,Yes,1,1
+L00394,Inner suburb,Townhouse,595000,112 m²,2,1,2013,Good,0.8,Yes,2,0
+L01026,Central,Condo,456000,39,1,1,1992,,0.3,No,9,0
+L01187,Central,Townhouse,693000,111,3,1,1999,Good,0.3,Yes,12,0
+L00228,Inner suburb,Detached,819000,176,4,3,2009,Good,0.8,Yes,4,1
+L01189,South shore,Townhouse,489000,121,3,3,1980,Good,1.8,Yes,7,1
+L00391,South shore,Detached,636000,171,4,2,1951,Good,1.5,No,4,0
+L00690,Central,Condo,498000,49,1,1,2002,renovated,1.0,No,5,1
+L01399,Outer suburb,Townhouse,519000,125,4,2,2012,Good,2.6,No,7,0
+L00810,Inner suburb,Detached,928000,218,5,3,2012,Good,2.0,Yes,2,0
+L00399,West island,Detached,961000,245,7,3,1946,Renovated,1.4,No,11,1
+L00566,Central,Condo,643000,103,3,2,1989,Good,0.1,Yes,3,0
+L00756,Central,Townhouse,685000,102,2,2,1997,Renovated,1.7,Yes,10,1
+L00704,Inner suburb,Townhouse,757000,107,2,2,N/A,Good,0.1,Yes,6,0
+L01505,West island,Detached,1085000,177,3,2,1981,Renovated,2.1,Yes,11,0
+L01747,South shore,Detached,793000,219,6,3,2003,Good,1.1,Yes,7,0
+L01458,South shore,Townhouse,576000,134,3,3,2014,Good,2.4,Yes,12,0
+L00046,South shore,Townhouse,512000,141,3,2,2015,Good,1.6,Yes,5,1
+L00360,Central,Townhouse,705000,111,2,2,1959,Renovated,1.4,No,3,1
+L01347,South shore,Detached,451000,108,3,1,1980,Good,1.9,Yes,9,1
+L01395,West island,Townhouse,512000,122,3,2,1955,Needs work,2.5,No,3,0
+L00467,Inner suburb,Condo,"CAD 349,000",62,1,1,1979,Good,0.9,No,9,0
+L01603,South shore,Detached,619000,121,4,2,1960,Needs work,2.6,Yes,11,0
+L01029,Central,Condo,756000,95,2,1,2018,Good,0.3,No,6,0
+L00606,Inner suburb,Townhouse,515000,102,3,2,1975,Good,1.9,Yes,6,1
+L00244,Central,Townhouse,593000,137,4,2,2003,Good,0.1,Yes,4,1
+L00459,West island,Townhouse,920000,165,4,2,2019,Renovated,1.7,Yes,8,0
+L00442,West island,Townhouse,795000,155,3,2,2012,Good,2.6,No,4,0
+L01008,Outer suburb,Condo,390000,75,2,2,1996,Needs work,3.2,unknown,10,0
+L01355,West island,Condo,510000,86,2,2,2016,Renovated,3.0,Yes,7,0
+L00104,South shore,  Detached  ,772000,218,5,3,1953,Good,1.9,Yes,7,1
+L01752,Inner suburb,Condo,380000,73,1,2,1986,Good,1.2,Yes,8,1
+L01815,West island,Detached,697000,152,3,2,1995,Needs work,3.0,No,11,0
+L00249,Outer suburb,Detached,701000,201,5,3,1996,Good,1.2,Yes,6,1
+L01698,South shore,Condo,306000,45,1,1,2015,Good,3.0,No,10,1
+L00477,Outer suburb,Detached,748000,243,6,4,1950,Good,unknown,Yes,5,1
+L01469,Outer suburb,Detached,926000,175,4,2,1952,Good,3.2,Yes,11,0
+L00012,Central,Condo,568000,85,1,1,1973,Renovated,0.7,No,6,1
+L01310,Central,Condo,545000,54,2,1,2000,Good,2.1,No,4,0
+L00668,Inner suburb,Townhouse,436000,102,3,1,1975,Good,0.7,No,10,0
+L01846,Outer suburb,Condo,426000,97,1,1,2023,Good,2.0,Yes,2,1
+L01560,South shore,Condo,406000,85,3,1,1990,Renovated,1.8,Yes,7,1
+L01455,Outer suburb,Condo,335000,80,1,1,1990,Needs work,1.9,No,6,0
+L00421,Outer suburb,Detached,458000,127,2,2,1998,Good,3.1,Yes,6,1
+L00330,Outer suburb,Detached,548000,120,3,2,1983,Good,1.7,No,2,0
+L01307,Inner suburb,Detached,797000,158,3,2,2007,Good,1.4,Yes,1,0
+L01439,Inner suburb,Condo,279000,39,2,1,1996,Good,0.6,Yes,8,0
+L01880,Inner suburb,Condo,462000,97,3,1,2014,Renovated,0.4,No,9,1
+L00195,Inner suburb,Detached,710000,144,3,2,1995,GOOD,1.4,No,12,0
+L01019,Inner suburb,Condo,433000,88,2,2,,Good,0.1,No,11,0
+L00651,Central,Detached,787000,150,4,2,2010,Good,0.2,No,10,1
+L01381,Outer suburb,Condo,385000,67,2,1,1979,Good,2.6,No,2,0
+L00182,Inner suburb,Condo,418000,83,2,2,1983,Good,0.7,Yes,2,1
+L01296,Inner suburb,Condo,518000,100,1,2,2010,Renovated,0.8,No,8,1
+L00221,Outer suburb,Detached,705000,156,3,3,1970,Needs work,25.5,Yes,5,0
+L01839,West island,Detached,690000,136,3,2,1969,Needs work,3.5,Yes,5,0
+L00921,South shore,Detached,579000,112,3,2,2000,Good,2.3,Yes,9,0
+L01646,Outer suburb,Townhouse,672000,165,4,2,2010,Good,2.3,Yes,10,0
+L00127,South shore,Detached,809000,175,4,2,1955,Good,1.8,No,7,0
+L01319,Inner suburb,Detached,783000,220,5,4,1962,Needs work,0.1,Yes,4,1
+L01459,Inner suburb,Detached,863000,188,4,3,2021,Good,1.4,No,11,0
+L00999,West island,Detached,775000,131,3,2,2025,Good,2.1,  Yes  ,9,1
+L00902,Central,Detached,1304000,235,6,3,1984,Renovated,0.1,No,5,0
+L01938,South shore,Townhouse,542000,91,2,1,2016,Renovated,2.7 km,No,2,1
+L00779,Outer suburb,Townhouse,364000,105,3,3,1961,Good,2.8,Yes,7,1
+L00276,Inner suburb,Townhouse,699000,136,2,3,2010,Good,0.9,No,1,0
+L00813,South shore,Townhouse,366000,113,3,1,2010,Needs work,2.1,Yes,8,0
+L01110,Central,Townhouse,698000,107,3,2,2023,Good,1.4,No,9,0
+L01398,Outer suburb,Detached,819000,190,5,3,1984,Renovated,3.8,Yes,11,0
+L00193,Inner suburb,Condo,2010000,39,2,1,1979,Renovated,0.7,No,2,0
+L00428,Outer suburb,Detached,745000,239,5,3,2008,Needs work,1.6,Yes,5,0
+L01490,South shore,Detached,613000,195,5,3,1946,Renovated,2.3,Yes,12,0
+L01502,West island,Townhouse,583000,109,3,2,1989,Good,1.8,Yes,10,0
+L01782,Inner suburb,Condo,382000,73,2,2,1990,Good,0.8,No,3,1
+L01916,Outer suburb,Townhouse,425000,122,3,2,2005,Good,3.7,Yes,4,0
+L01219,Inner suburb,Condo,389000,79,2,2,1991,Good,2.6,No,6,1
+L01099,Central,Condo,654000,95,3,2,2014,Good,0.6,No,1,1
+L00605,South shore,Condo,389000,77,2,1,1982,Renovated,1.7,No,8,1
+L00318,Inner suburb,Condo,596000,99,2,2,2004,Good,2.3,No,2,0
+L01781,Outer suburb,Detached,836000,222,5,3,2001,Good,1.9,Yes,10,0
+L01911,Central,Condo,393000,63,1,1,2018,Good,0.1,No,8,0
+L01507,Inner suburb,Condo,732000,127,4,2,2016,Renovated,0.4,Yes,1,1
+L01267,Inner suburb,Detached,765000,195,5,3,1969,Needs work,0.1,Yes,3,1
+L01423,West island,Condo,483000,75,1,1,2021,Good,2.5,No,7,0
+L01688,Central,Townhouse,665000,142,3,2,1972,Good,1.5,No,4,1
+L01126,Inner suburb,Condo,583000,118,3,3,2012,Good,0.1,No,3,0
+L00695,Inner suburb,Detached,848000,266,6,4,1960,Good,0.8,Yes,4,1
+L00822,Outer suburb,Townhouse,453000,88,2,1,1961,Needs work,2.0,No,6,0
+L00081,Central,Condo,405000,77,2,1,2007,Needs work,1.2,No,1,1
+L00194,South shore,Detached,662000,202,5,3,2000,Good,2.6,No,11,0
+L00956,Outer suburb,Detached,468000,91,3,1,1996,Good,2.8,Yes,2,0
+L01567,Central,Condo,532000,90,2,2,2005,Good,0.7,No,2,0
+L01287,Inner suburb,Condo,565000,112,4,2,2011,Renovated,2.3,No,9,1
+L01555,South shore,Detached,813000,196,5,3,2023,Renovated,2.2,Yes,3,0
+L01702,Central,Condo,479000,82,2,1,2021,Needs work,0.1,No,7,0
+L00240,South shore,Condo,568000,130,3,2,1973,Good,2.1,Yes,11,0
+L00492,Inner suburb,Condo,473000,107,3,1,1997,Needs work,2.2,No,12,0
+L01032,West island,Townhouse,573000,97,3,1,1971,Good,2.4,Yes,8,0
+L01760,Outer suburb,Detached,693000,178,4,3,1967,Renovated,3.5,No,10,1
+L01129,Outer suburb,Detached,459000,173,4,2,1987,Good,3.2,Yes,7,1
+L00155,Outer suburb,Detached,870000,221,6,3,1998,Renovated,2.4,Yes,9,1
+L00305,West island,Condo,667000,123,4,2,2019,Good,2.0 km,No,5,1
+L01474,Outer suburb,Condo,578000,104,2,2,2024,Good,3.8,No,8,0
+L01898,Outer suburb,Detached,722000,199,4,3,2021,Good,2.9,Yes,7,0
+L01611,Central,Condo,559000,81,2,2,1996,Good,1.0,No,10,0
+L00653,South shore,Townhouse,558000,103,3,3,2021,Good,1.9,Yes,9,0
+L00429,West island,Detached,678000,118,2,3,1988,Good,24.4,Yes,3,0
+L00963,West island,Detached,937000,180,5,2,1984,Good,2.3,Yes,8,0
+L01468,central,Condo,502000,53,1,1,2019,Good,0.1,No,4,0
+L01175,Inner suburb,Townhouse,483000,93,2,2,2009,Needs work,1.8,Yes,3,0
+L00746,Outer suburb,Condo,380000,78,2,1,2018,Good,2.4,No,5,0
+L00939,South shore,Townhouse,649000,,4,2,1992,Good,0.1,No,12,1
+L00725,Inner suburb,Townhouse,676000,158,4,3,2012,Good,1.8,no,11,1
+L01408,Inner suburb,Detached,620000,150,4,2,2006,Good,2.0,Yes,1,0
+L01636,Central,Condo,569000,76,2,1,2003,Good,0.1,No,9,1
+L01049,Inner suburb,Detached,836000,219,4,3,1973,Good,2.5,Yes,5,1
+L01201,Outer suburb,Condo,307000,85,1,1,1973,Needs work,2.8,No,4,1
+L01903,Inner suburb,Detached,741000,138,4,2,1982,Good,0.9,No,12,0
+L01452,Central,Townhouse,658000,87,2,1,2001,Good,0.1,Yes,6,0
+L00621,Outer suburb,Detached,585000,173,4,3,2002,Good,2.6,Yes,6,1
+L00919,Central,Townhouse,791000,119,3,2,1992,Good,0.1,Yes,12,0
+L01535,Central,Condo,571000,-20,2,1,1990,Renovated,0.1,No,11,1
+L01692,West island,Detached,844000,210,5,3,1985,Good,2.8,Yes,11,0
+L01690,Outer suburb,Detached,881000,199,5,3,1973,Renovated,3.5,Yes,8,0
+L00291,South shore,Townhouse,540000,154,-2,2,1946,Renovated,1.6,Yes,3,1
+L00192,West island,Condo,375000,58,2,2,2006,Good,2.6,Yes,4,0
+L00183,South shore,Condo,340000,45,1,2,2016,Renovated,0.8,Yes,3,1
+L00402,Inner suburb,Townhouse,662000,115,2,2,2000,Good,0.1,Yes,5,0
+L01249,Inner suburb,Condo,356000,39,1,1,2022,Renovated,1.4,Yes,8,0
+L01321,South shore,Condo,228000,51,2,1,1971,Needs work,3.0,No,1,0
+L00414,West island,Detached,638000,134,3,3,2002,Needs work,2.6,No,11,1
+L01367,Outer suburb,Condo,625000,124,4,3,2021,Renovated,2.2,No,3,0
+L00298,Inner suburb,Condo,391000,47,1,2,1984,Good,1.5,Yes,5,0
+L01520,Outer suburb,Condo,355000,77,1,2,,Good,3.1,Yes,5,1
+L00529,Inner suburb,Detached,694000,155,4,3,1971,Good,0.7,Yes,10,1
+L00061,South shore,  Detached  ,578000,144,5,2,1956,Needs work,2.8,Yes,12,0
+L00500,Inner suburb,Townhouse,614000,140,4,2,1949,Good,1.0,Yes,12,0
+L01757,Inner suburb,Condo,508000,116,3,2,1986,Good,1.5,No,9,1
+L00284,West island,Detached,842000,182,5,3,1977,Good,3.1,  Yes  ,2,0
+L01564,Outer suburb,Detached,525000,159,5,2,1993,Good,2.5,Yes,8,1
+L01845,Inner suburb,Detached,450000,109,3,2,2003,Good,1.8,Yes,8,1
+L00446,Inner suburb,Condo,598000,86,3,2,2021,Renovated,1.5,Yes,5,0
+L00910,South shore,Condo,344000,101,3,1,2004,Needs work,2.3,No,9,0
+L00735,West island,Detached,868000,183,4,3,1998,Good,2.3,Yes,3,0
+L01132,Central,DETACHED,643000,136,3,2,1971,Good,0.6,Yes,7,1
+L01001,South shore,Townhouse,493000,135,3,2,1985,Good,1.9,Yes,3,0
+L01848,South shore,Townhouse,541000,111,2,2,2005,Good,1.8,Yes,6,0
+L00761,Outer suburb,Townhouse,385000,139,4,2,1993,Needs work,2.5,No,11,1
+L00821,Central,Condo,415000,65,,1,2013,Good,0.5,No,12,0
+L00471,Outer suburb,Condo,260000,66,1,1,2007,Needs work,2.7,No,10,0
+L00940,Central,Condo,436000,101,2,2,1988,Needs work,0.1,No,1,1
+L01807,Central,Condo,607000,90,2,1,2023,N/A,1.3,No,10,0
+L00935,Central,Townhouse,753000,133,3,3,2014,Good,0.8,Yes,3,0
+L01915,Outer suburb,Condo,387000,91,3,3,1971,Needs work,2.7,No,8,0
+L01345,Inner suburb,Detached,429000,73,2,2,1986,Good,2.1,Yes,12,0
+L01083,Inner suburb,Detached,831000,221,5,3,2013,Good,0.9,Yes,11,0
+L00265,Inner suburb,Condo,495000,79,1,2,2025,Good,0.1,No,3,1
+L00314,Outer suburb,Condo,362000,67,2,1,2015,Good,3.5,Yes,8,0
+L01776,Central,Condo,490000,82,1,1,1989,Good,0.9,Yes,8,1
+L01739,Central,Condo,621000,96,3,2,1981,Renovated,0.5,No,10,0
+L01721,Inner suburb,Townhouse,485000,113,2,2,2020,Renovated,2.3,No,1,1
+L01213,West island,Detached,512000,87,,1,2015,Good,2.0,Yes,7,1
+L00136,Inner suburb,Condo,526000,112,3,2,2024,Good,0.7,No,8,1
+L01628,West island,Detached,698000,166,4,2,1979,Good,2.2,No,4,1
+L00588,West island,Townhouse,997000,159,4,2,2001,Good,1.8,Yes,2,0
+L00224,Inner suburb,Condo,324000,49,1,1,1978,Renovated,0.8,Yes,5,0
+L01392,Inner suburb,Condo,543000,134,3,1,1973,Good,0.3,No,1,0
+L00251,South shore,Detached,494000,141,4,2,1960,Good,2.9,Yes,10,0
+L01811,Outer suburb,Detached,894000,174,4,3,2005,Good,3.2,Yes,10,0
+L00971,Outer suburb,Townhouse,586000,164,4,3,2020,Good,3.2,Yes,1,0
+L01105,West island,Townhouse,557000,132,3,3,1980,Good,1.7,No,5,1
+L01627,Inner suburb,Detached,966000,212,5,4,1987,Good,1.5,Yes,12,0
+L00448,Inner suburb,Detached,633000,159,4,3,1994,Good,0.4,Yes,6,1
+L01904,Outer suburb,Condo,302000,55,1,1,2014,Renovated,2.5,No,11,1
+L00793,Outer suburb,Townhouse,457000,156,3,3,1963,Needs work,2.5,Yes,3,0
+L01107,Central,Condo,642000,99,1,1,1997,Good,1.0,No,4,0
+L00426,West island,Townhouse,625000,104,2,1,1981,Needs work,2.3,unknown,7,0
+L00107,Central,Townhouse,607000,128,4,2,1993,Good,0.1,Yes,11,1
+L01433,South shore,Townhouse,643000,129,3,2,2022,Good,2.9,No,8,0
+L01736,Outer suburb,Detached,632000,189,4,4,1996,Good,1.4,Yes,2,0
+L01792,Inner suburb,Detached,758000,195,4,3,2012,Good,0.9,Yes,1,1
+L00572,Central,Condo,682000,124,3,2,2006,Needs work,1.8,No,8,0
+L01138,Inner suburb,Detached,995000,175,3,2,2021,Renovated,1.1,Yes,3,1
+L01273,Inner suburb,Condo,405000,57,1,2,1998,Good,0.4,Yes,5,0
+L00860,South shore,Townhouse,680000,158,3,2,1967,Renovated,3.0,Yes,12,0
+L01160,Outer suburb,Townhouse,559000,97,2,2,2009,Renovated,2.0,Yes,12,1
+L01406,South shore,Detached,513000,138,3,2,1950,Good,2.3,Yes,4,0
+L00901,Inner suburb,Condo,376000,N/A,2,1,1975,Renovated,0.8,Yes,3,1
+L00437,Inner suburb,Detached,724000,172,4,2,2099,Good,1.0,Yes,12,1
+L00110,West island,Detached,756000,181,4,2,1978,Renovated,2.3,Yes,12,1
+L01826,Inner suburb,Detached,764000,187,4,3,1958,Needs work,1.9,Yes,10,1
+L00207,Inner suburb,Detached,702000,194,5,3,2013,Good,1.5,Yes,2,1
+L01828,Central,Townhouse,634000,102,2,2,1956,Good,0.1,Yes,15,1
+L00313,Outer suburb,Detached,516000,148,3,3,2010,Needs work,1.9,Yes,5,1
+L00866,Central,Condo,521000,64,1,1,unknown,Good,0.4,No,5,1
+L01950,Central,Condo,301000,63,2,1,1991,Good,0.9,No,5,1
+L01255,Inner suburb,Condo,527000,107,3,2,1987,Renovated,1.6,No,4,1
+L00563,Outer suburb,Townhouse,601000,167,4,3,1945,Good,3.4,Yes,7,0
+L01112,South shore,Detached,539000,unknown,2,2,1974,Renovated,1.3,Yes,6,1
+L01305,Outer suburb,Condo,390000,-20,1,1,2021,Good,3.4,Yes,8,1
+L01659,Inner suburb,Condo,494000,93,3,1,1990,,2.8,No,9,0
+L00164,South shore,Detached,708000,172,4,2,1988,Renovated,2.7,Yes,1,1
+L01813,Inner suburb,Condo,605000,75,2,2,2003,Good,2.1,No,9,0
+L00470,Central,Condo,650000,105,2,2,1985,Needs work,0.1,Yes,10,0
+L01559,Central,Condo,521000,75,1,1,1977,Renovated,0.2,No,11,1
+L00838,South shore,Townhouse,554000,136,2,1,1963,Good,1.9,No,10,0
+L01500,Outer suburb,Detached,629000,155,4,3,1994,Needs work,2.5,Yes,11,0
+L00037,Outer suburb,Condo,385000,86,2,1,2023,Renovated,3.8 km,No,8,0
+L01100,Inner suburb,Condo,303000,68,2,2,1986,Good,0.1,Yes,9,1
+L00535,Inner suburb,Condo,481000,63,2,2,2012,Good,0.9,No,4,0
+L01746,Central,Condo,623000,97,3,1,1987,GOOD,1.3,Yes,3,0
+L00680,Central,Condo,390000,77,2,1,2009,Good,0.9,No,4,1
+L01212,West island,Detached,1113000,165,unknown,2,1996,Good,1.4,Yes,12,0
+L00699,Inner suburb,Condo,420000,70,1,2,2000,Good,1.6,No,12,0
+L01276,South shore,Townhouse,581000,156,4,3,1972,Renovated,0.5,No,5,1
+L01431,Inner suburb,Townhouse,738000,162,4,3,1967,Good,1.6,Yes,8,0
+L00392,Central,Condo,609000,123,3,2,1996,Good,0.4,Yes,8,0
+L01071,Outer suburb,Detached,583000,165,5,2,1957,Good,3.4,Yes,11,0
+L01462,South shore,Condo,407000,88,3,1,2022,Good,2.2,Yes,1,1
+L00348,Outer suburb,Detached,502000,151,4,2,1974,Good,2.9,Yes,10,0
+L01011,West island,Condo,328000,40,2,1,1984,Good,2.5,No,1,0
+L00897,Outer suburb,Townhouse,566000,147,4,3,1960,Good,3.7,No,11,0
+L01592,South shore,Detached,957000,246,6,3,1990,Good,2.2,Yes,8,0
+L01926,South shore,Detached,591000,152,4,2,1988,Needs work,1.7,Yes,2,0
+L00686,Central,Condo,659000,89,2,1,2005,Renovated,0.1,  Yes  ,3,0
+L00863,West island,Townhouse,528000,105,2,2,1952,Needs work,2.5,Yes,2,0
+L00272,Inner suburb,Condo,517000,98,3,2,2010,Good,1.7,No,5,0
+L01856,Central,Condo,662000,114,2,2,1973,Good,0.2,No,12,0
+L01695,Inner suburb,Detached,642000,170,4,3,1962,Good,0.9,Yes,9,1
+L01387,Outer suburb,Townhouse,497000,110,2,1,2002,Good,3.4,Yes,7,1
+L01200,Central,Condo,825000,102,2,1,1995,Renovated,1.1,Yes,3,0
+L01208,South shore,Condo,N/A,58,2,1,1996,Good,2.0,No,7,0
+L00127,South shore,Detached,809000,175,4,2,1955,Good,1.8,No,7,0
+L01006,South shore,Condo,447000,82,3,2,1984,Renovated,2.3,No,4,0
+L01041,Inner suburb,Condo,356000,52,1,1,1987,Good,1.7,No,6,0
+L00777,South shore,Townhouse,470000,79,1,2,2006,Good,2.1,Yes,12,0
+L00455,Inner suburb,Condo,469000,94,3,1,2002,Good,1.0,N/A,8,0
+L01376,South shore,Townhouse,515000,98,2,2,1979,Good,2.5,No,4,0
+L01385,Outer suburb,Townhouse,566000,116,2,2,1999,Good,2.8,No,7,0
+L00646,Outer suburb,Detached,525000,166,4,3,1997,Needs work,3.1,No,1,0
+L01331,Central,Townhouse,767000,137,3,3,1982,Good,1.2,No,4,1
+L01854,Inner suburb,Townhouse,691000,156,4,2,1961,Good,1.6,Yes,8,0
+L01745,Inner suburb,Townhouse,605000,134,4,3,2007,Good,1.0,No,1,0
+L01078,South shore,Condo,490000,132,4,2,1970,Good,1.3,No,12,1
+L01580,South shore,Condo,522000,105,3,2,1970,Renovated,1.1,No,3,1
+L00307,Central,Condo,521000,110,3,2,1972,Good,1.5,No,2,0
+L00673,South shore,Detached,850000,241,6,4,1976,Needs work,0.5,Yes,11,0
+L00848,Central,Condo,840000,145,5,2,2005,Good,1.0,No,9,0
+L01917,Outer suburb,Condo,327000,89,3,2,1980,Needs work,1.9,No,10,0
+L00587,South shore,Detached,877000,247,7,3,2000,Good,1.6,Yes,5,1
+L00816,West island,Condo,280000,39,1,2,1995,Needs work,2.6,Yes,4,0
+L00635,Outer suburb,Detached,528000,173 m²,4,3,1981,Renovated,3.2,Yes,9,1
+L00427,Outer suburb,Detached,704000,158,4,3,1965,Renovated,3.4,Yes,9,0
